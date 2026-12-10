@@ -50,6 +50,8 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 .legend{position:absolute;left:12px;bottom:24px;z-index:500;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:8px 10px;font-size:13px;color:var(--mute);max-width:calc(100% - 24px)}
 .list{padding:14px max(3vw,16px) 40px}
 #sum{font-weight:600;margin:4px 0 12px}
+.wk{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:16px 0 4px;padding:12px 14px;border-radius:6px;background:var(--sea);font-size:15px}
+.wk p{margin:0;flex:1 1 260px}
 #sel{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px;padding:10px 12px;border-radius:6px;background:color-mix(in srgb,var(--pin) 12%,var(--panel));border:1px solid var(--pin)}
 #sel b{font-size:18px}
 .ep{border-top:1px solid var(--rule);padding:12px 0}
@@ -57,7 +59,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 .ep h3 a{font-weight:800}
 .ep .who{color:var(--mute);font-size:14px;font-weight:400}
 .ep ul{list-style:none;margin:0;padding:0}
-.ep li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:3px 0;font-size:15px}
+.ep li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;padding:3px 0;font-size:15px}
 .ep li .t{font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap;font-size:14px;padding-top:1px}
 .ep li.hit{font-weight:600}
 .ep li.hit .t{color:var(--pin)}
@@ -65,9 +67,10 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 mark{background:color-mix(in srgb,var(--pin) 25%,transparent);color:inherit;border-radius:2px}
 #more{margin-top:12px}
 .empty{color:var(--mute);padding:20px 0}
-.ep li>span:last-child{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+.pl{text-align:start}
+.ep li>span:nth-child(2){display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
 .note{flex-basis:100%;font-size:14px;font-weight:400;color:var(--mute);font-style:italic}
-.rep{border:0;background:none;padding:0 2px;min-height:0;font-size:13px;font-weight:400;color:var(--mute);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+.rep{align-self:start;white-space:nowrap;border:0;background:none;padding:0 2px;min-height:0;font-size:13px;font-weight:400;color:var(--mute);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
 .rep:hover{color:var(--pin)}
 @media(hover:hover){.rep{opacity:0}.ep li:hover .rep,.rep:focus-visible,.rep[aria-expanded=true]{opacity:1}}
 .rp{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:4px 0 6px;padding:10px 12px;border-radius:6px;background:var(--panel);border:1px solid var(--rule);font-size:14px;font-weight:400}
@@ -77,7 +80,8 @@ footer details{max-width:75ch}
 footer summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:15px;min-height:32px}
 footer ul{padding-left:1.2em;margin:8px 0}
 footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-top:1px solid var(--rule)}
-@media(max-width:600px){.ctl label.grow{flex-basis:100%}}
+@media(max-width:600px){.ctl label.grow{flex-basis:100%}.ep li{grid-template-columns:auto minmax(0,1fr)}.rep{grid-column:2;justify-self:start}}
+@media(max-width:600px) and (hover:hover){.rep{display:none}.ep li:hover .rep,.rep[aria-expanded=true]{display:inline}}
 @media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.mapwrap{position:relative;height:62svh;min-height:380px;border-right:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -150,22 +154,53 @@ async function getJSON(url,label){
   return JSON.parse(new TextDecoder().decode(b));
 }
 
+// Treffnivå per innslag (det svakaste søkjeordet avgjer):
+// 4 = heilt ord i sjølve innslaget (tittel, notat, stad), 3 = del av eit ord i innslaget («osa» i «Mjøsa»),
+// 2 = heilt ord berre i episoden (medverkande, dato), 1 = del av eit ord i episoden.
+// Det beste nivået med treff blir vist, resten bak ein knapp.
+const isW=c=>c!==undefined&&/[a-z0-9]/.test(c);
+function whole(str,t){let i=str.indexOf(t);while(i>=0){if(!isW(str[i-1])&&!isW(str[i+t.length]))return true;i=str.indexOf(t,i+1)}return false}
+const qToks=()=>fold($('q').value.trim()).split(/\s+/).filter(Boolean);
+let wide=false,weakInfo=null,TOP=4;
+
 function matches(useSel){
-  const q=fold($('q').value.trim()),toks=q.split(/\s+/).filter(Boolean);
+  const toks=qToks();
   const y0=+$('y0').value||1976,y1=+$('y1').value||2026;
   const out=[];
   for(const s of SEG){
     const e=E[s.e];if(e.y<y0||e.y>y1)continue;
     if(useSel&&sel>=0&&s.p!==sel)continue;
-    if(toks.length&&!toks.every(t=>s.f.includes(t)||e.f.includes(t)))continue;
-    out.push(s);
+    let lv=4;
+    for(const t of toks){
+      const l=whole(s.f,t)?4:s.f.includes(t)?3:whole(e.f,t)?2:e.f.includes(t)?1:0;
+      lv=Math.min(lv,l);if(!lv)break;
+    }
+    if(!lv)continue;
+    s.lv=lv;out.push(s);
+  }
+  return out;
+}
+
+// Døme på ord som berre inneheld søkjeordet, til hjelpeteksten («Rosa, Kosakk»)
+function partWords(segs,toks){
+  const seen=new Set(),out=[];
+  for(const s of segs){
+    for(const w of (s.t+' '+s.n).split(/[^\p{L}\p{N}-]+/u)){
+      const f=fold(w);
+      if(w&&toks.some(t=>f.includes(t)&&f!==t)&&!seen.has(f)){seen.add(f);out.push(w);if(out.length>=4)return out}
+    }
   }
   return out;
 }
 
 function render(){
   const forMap=matches(false),all=sel>=0?matches(true):forMap;
-  const cnt=new Map();for(const s of forMap)if(s.p>=0)cnt.set(s.p,(cnt.get(s.p)||0)+1);
+  const top=arr=>arr.reduce((m,s)=>Math.max(m,s.lv),0);
+  TOP=top(all);
+  const strong=all.filter(s=>s.lv===TOP),weak=all.filter(s=>s.lv<TOP);
+  const showWeak=wide;
+  const topM=top(forMap),mapSet=forMap.filter(s=>s.lv===topM||showWeak);
+  const cnt=new Map();for(const s of mapSet)if(s.p>=0)cnt.set(s.p,(cnt.get(s.p)||0)+1);
   const c=pinColor(),ink=getComputedStyle(document.body).color;
   layer.clearLayers();marks=[];
   [...cnt].sort((a,b)=>b[1]-a[1]).forEach(([i,n])=>{
@@ -175,9 +210,12 @@ function render(){
       .on('click',()=>pick(i===sel?-1:i)).addTo(layer);
     marks.push([m,n,on]);
   });
-  hits=all;shown=60;
-  const nEp=new Set(all.map(s=>s.e)).size;
-  $('sum').textContent=all.length.toLocaleString('nb')+' innslag i '+nEp.toLocaleString('nb')+' episodar'+(sel<0?', '+cnt.size.toLocaleString('nb')+' stader på kartet':'');
+  hits=strong.concat(showWeak?weak:[]);shown=60;
+  const part=weak.filter(s=>s.lv===3);
+  weakInfo=weak.length||(TOP===3&&all.length)?{name:weak.filter(s=>s.lv<=2).length,part:part.length,shown:showWeak,only:TOP===3&&!weak.length,partTop:TOP===3,words:partWords(TOP===3?strong:part,qToks())}:null;
+  const nEp=new Set(hits.map(s=>s.e)).size;
+  const nb=n=>n.toLocaleString('nb');
+  $('sum').textContent=nb(hits.length)+' innslag i '+nb(nEp)+(nEp===1?' episode':' episodar')+(sel<0?', '+nb(cnt.size)+(cnt.size===1?' stad':' stader')+' på kartet':'');
   $('legend').textContent='Prikkstorleik = tal på innslag. Zoom inn for detaljar.';
   list();
 }
@@ -192,18 +230,36 @@ function hl(text,toks){
   return o+esc(text.slice(p));
 }
 
+function epHTML(ei,hs,toks){
+  const e=E[ei];
+  return '<article class="ep"><h3><a href="https://tv.nrk.no/serie/norge-rundt/'+e.y+'/'+encodeURIComponent(e.id)+'" target="_blank" rel="noopener">'+esc(fmtDate(e.d))+'</a><span class="who">'+esc(e.p||'')+'</span></h3><ul>'+
+  e.segs.map((s,si)=>'<li class="'+(hs.has(s)?'hit':'')+'"><span class="t">'+mmss(s.a)+'</span><span>'+(s.p>=0?'<button type="button" class="pl" data-p="'+s.p+'">'+hl(s.t,toks)+'</button>':'<span>'+hl(s.t,toks)+'</span>')+(s.n?'<span class="note">'+hl(s.n,toks)+'</span>':'')+'</span><button type="button" class="rep" data-e="'+ei+'" data-s="'+si+'" aria-expanded="false">Meld feil / legg til</button></li>').join('')+'</ul></article>';
+}
+
 function list(){
-  const toks=fold($('q').value.trim()).split(/\s+/).filter(Boolean);
-  const byEp=new Map();for(const s of hits){if(!byEp.has(s.e))byEp.set(s.e,new Set());byEp.get(s.e).add(s)}
-  const eps=[...byEp.keys()].sort((a,b)=>E[a].d<E[b].d?-1:1);
-  if(!eps.length){$('res').innerHTML='<p class="empty">Ingen innslag passar. Prøv eit kortare søkjeord, ei anna skrivemåte, eller utvid årstala.</p>';$('more').hidden=true;return}
-  $('res').innerHTML=eps.slice(0,shown).map(ei=>{
-    const e=E[ei],hs=byEp.get(ei);
-    return '<article class="ep"><h3><a href="https://tv.nrk.no/serie/norge-rundt/'+e.y+'/'+encodeURIComponent(e.id)+'" target="_blank" rel="noopener">'+esc(fmtDate(e.d))+'</a><span class="who">'+esc(e.p||'')+'</span></h3><ul>'+
-    e.segs.map((s,si)=>'<li class="'+(hs.has(s)?'hit':'')+'"><span class="t">'+mmss(s.a)+'</span><span>'+(s.p>=0?'<button type="button" class="pl" data-p="'+s.p+'">'+hl(s.t,toks)+'</button>':'<span>'+hl(s.t,toks)+'</span>')+'<button type="button" class="rep" data-e="'+ei+'" data-s="'+si+'" aria-expanded="false">Meld feil / legg til</button>'+(s.n?'<span class="note">'+hl(s.n,toks)+'</span>':'')+'</span></li>').join('')+'</ul></article>';
-  }).join('');
-  $('more').hidden=eps.length<=shown;
-  $('more').textContent='Vis fleire ('+(eps.length-shown).toLocaleString('nb')+' episodar til)';
+  const toks=qToks(),q=$('q').value.trim();
+  const group=segs=>{const m=new Map();for(const s of segs){if(!m.has(s.e))m.set(s.e,new Set());m.get(s.e).add(s)}return m};
+  const A=group(hits.filter(s=>s.lv===TOP)),B=group(hits.filter(s=>s.lv<TOP));
+  // Ein episode med både heilord- og delord-treff står i første gruppa, med alle treffa merka
+  for(const [ei,set] of B)if(A.has(ei)){for(const s of set)A.get(ei).add(s);B.delete(ei)}
+  const byDate=(a,b)=>E[a].d<E[b].d?-1:1;
+  const items=[...[...A.keys()].sort(byDate).map(ei=>['ep',ei,A]),...(weakInfo?[['wk']]:[]),...[...B.keys()].sort(byDate).map(ei=>['ep',ei,B])];
+  if(!A.size&&!weakInfo){$('res').innerHTML='<p class="empty">Ingen innslag passar. Prøv eit kortare søkjeord, ei anna skrivemåte, eller utvid årstala.</p>';$('more').hidden=true;return}
+  const ex=weakInfo&&weakInfo.words.length?' (t.d. '+weakInfo.words.map(esc).join(', ')+')':'';
+  const nb=n=>n.toLocaleString('nb');
+  const wk=()=>{
+    const head=weakInfo.partTop?'Ingen innslag har heile ordet «'+esc(q)+'». Over er innslag der det er ein del av eit ord'+ex+'. ':'';
+    if(weakInfo.only)return '<div class="wk"><p>'+head+'</p></div>';
+    const bits=[];
+    if(weakInfo.part)bits.push(nb(weakInfo.part)+' innslag der «'+esc(q)+'» er ein del av eit ord'+ex);
+    if(weakInfo.name)bits.push(nb(weakInfo.name)+' innslag i episodar der «'+esc(q)+'» står i namnet på nokon som var med, eller i datoen');
+    return '<div class="wk"><p>'+head+'Fleire treff: '+bits.join(', og ')+'.</p><button type="button" id="wkb">'+(weakInfo.shown?'Skjul desse':'Vis desse òg')+'</button></div>';
+  };
+  let n=0;
+  $('res').innerHTML=items.filter(it=>it[0]==='wk'||n++<shown).map(it=>it[0]==='wk'?wk():epHTML(it[1],it[2].get(it[1]),toks)).join('');
+  const left=items.filter(it=>it[0]==='ep').length-shown;
+  $('more').hidden=left<=0;
+  $('more').textContent='Vis fleire ('+left.toLocaleString('nb')+' episodar til)';
 }
 
 function pick(i){
@@ -225,6 +281,7 @@ function reportLinks(e,s){
   return h;
 }
 $('res').addEventListener('click',ev=>{
+  if(ev.target.id==='wkb'){wide=!wide;render();return}
   const b=ev.target.closest('.pl');if(b){pick(+b.dataset.p);return}
   const r=ev.target.closest('.rep');if(!r)return;
   const li=r.closest('li'),open=li.querySelector('.rp');
@@ -236,10 +293,10 @@ $('res').addEventListener('click',ev=>{
 $('genrep').innerHTML='Meld det inn: '+reportLinks(null,null).replace(/<a /g,'<a style="text-decoration:underline" ');
 $('selx').onclick=()=>pick(-1);
 $('more').onclick=()=>{shown+=60;list()};
-let tmr;$('q').addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,180)});
+let tmr;$('q').addEventListener('input',()=>{clearTimeout(tmr);wide=false;tmr=setTimeout(render,180)});
 $('y0').addEventListener('change',render);$('y1').addEventListener('change',render);
 $('f').addEventListener('submit',ev=>{ev.preventDefault();render()});
-$('reset').onclick=()=>{$('q').value='';$('y0').value=$('y0').min;$('y1').value=$('y1').max;sel=-1;$('sel').style.display='none';map.flyToBounds(NORWAY,{duration:.6});render()};
+$('reset').onclick=()=>{$('q').value='';wide=false;$('y0').value=$('y0').min;$('y1').value=$('y1').max;sel=-1;$('sel').style.display='none';map.flyToBounds(NORWAY,{duration:.6});render()};
 map.on('zoomend',()=>{for(const [m,n,on] of marks)m.setRadius(on?rad(n)+3:rad(n))});
 const ro=new ResizeObserver(()=>map.invalidateSize());ro.observe($('map'));
 
