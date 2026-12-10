@@ -127,7 +127,7 @@ const fmtDate=d=>{const [y,m,dd]=d.split('-').map(Number);return dd+'. '+['janua
 let P=[],E=[],SEG=[],sel=-1,shown=60,hits=[];
 // Innmelding av rettingar. Fyll inn Google-skjemaet sine felt-ID-ar (entry.NNN) når skjemaet er klart; tom url = berre GitHub.
 const GH='https://github.com/hausnes/norgerundt/issues/new';
-const FORM={url:'',type:'',episode:'',innslag:'',stad_no:''};
+const FORM={url:'https://docs.google.com/forms/d/e/1FAIpQLSdEu5TRB9ZHfJ4ShlQlVxOxSR7ylcCAoEYI3r0_D7fU90vPvw/viewform',type:'entry.1016630389',episode:'entry.1841117500',innslag:'entry.1837167188',stad_no:'entry.656192284'};
 const NORWAY=[[57.9,4.5],[71.2,31.2]];
 const dark=()=>document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
 const map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:3,maxZoom:18,worldCopyJump:false}).fitBounds(NORWAY,{padding:[8,8]});
