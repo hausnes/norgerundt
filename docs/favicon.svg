@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#13242e"/>
+  <!-- ring = «rundt», med opning og pil -->
+  <path d="M50.5 22.5A22 22 0 1 1 41 12.3" fill="none" stroke="#bfe3ee" stroke-width="5" stroke-linecap="round"/>
+  <path d="M38.5 5.5 L49 12.5 L38.2 18.2 Z" fill="#bfe3ee"/>
+  <!-- kartnål -->
+  <path d="M32 15c-7.7 0-13.5 5.9-13.5 13.3C18.5 38 32 50 32 50s13.5-12 13.5-21.7C45.5 20.9 39.7 15 32 15z" fill="#d6127e" stroke="#13242e" stroke-width="2"/>
+  <circle cx="32" cy="28.5" r="5" fill="#fbfbf2"/>
+</svg>
