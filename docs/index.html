@@ -61,6 +61,17 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 mark{background:color-mix(in srgb,var(--pin) 25%,transparent);color:inherit;border-radius:2px}
 #more{margin-top:12px}
 .empty{color:var(--mute);padding:20px 0}
+.ep li>span:last-child{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+.note{flex-basis:100%;font-size:14px;font-weight:400;color:var(--mute);font-style:italic}
+.rep{border:0;background:none;padding:0 2px;min-height:0;font-size:13px;font-weight:400;color:var(--mute);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+.rep:hover{color:var(--pin)}
+@media(hover:hover){.rep{opacity:0}.ep li:hover .rep,.rep:focus-visible,.rep[aria-expanded=true]{opacity:1}}
+.rp{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:4px 0 6px;padding:10px 12px;border-radius:6px;background:var(--panel);border:1px solid var(--rule);font-size:14px;font-weight:400}
+.rp a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:6px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);text-decoration:none;font-weight:600}
+.rp a:hover{border-color:var(--pin)}
+footer details{max-width:75ch}
+footer summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:15px;min-height:32px}
+footer ul{padding-left:1.2em;margin:8px 0}
 footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-top:1px solid var(--rule)}
 @media(max-width:600px){.ctl label.grow{flex-basis:100%}}
 @media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.mapwrap{position:relative;height:62svh;min-height:380px;border-right:0}}
@@ -90,7 +101,21 @@ footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-t
 <button type="button" id="more" hidden>Vis fleire</button>
 </section>
 </main>
-<footer>Uoffisiell oversikt laga frå NRK sitt opne programdata (innslagsmerke i kvar episode). Stader er funne automatisk med Kartverket sitt stadnamn-API og kan vere feil når fleire stader har same namn. Kart: © Kartverket (CC BY 4.0). Episodane ligg på tv.nrk.no.</footer>
+<footer>
+<details id="om">
+<summary>Om dataa, feil og rettingar</summary>
+<p>Dette er ei uoffisiell oversikt og har ikkje noko med NRK å gjere. Episodane ligg på <a href="https://tv.nrk.no/serie/norge-rundt">tv.nrk.no</a>.</p>
+<ul>
+<li><b>Kjelde:</b> innslagsmerka (tittel og tidskode) i NRK sitt opne programdata for kvar episode.</li>
+<li><b>Plassering:</b> stader er funne automatisk med Kartverket sitt stadnamn-API, ut frå teksten før kolon i innslagstittelen («Osa: Nye arbeidsplasser»).</li>
+<li><b>Dekning:</b> om lag halvparten av innslaga har stad på kartet. Frå rundt 2010 har titlane sjeldan stadnamn, så kartet er tynt for nyare år. Alle innslag er likevel søkbare som tekst.</li>
+<li><b>Kjende feil:</b> stadnamn som finst fleire stader (Bø, Nes, Sand …) kan hamne feil. Stader som er gjetta ut frå tittelen, er merkte når du vel dei.</li>
+<li><b>Rettingar:</b> trykk «Meld feil / legg til» ved eit innslag. Du kan òg melde frå om personar, bedrifter eller andre ting du veit om innslaget. Slikt blir søkbart når det er lagt inn.</li>
+</ul>
+<p>Manglar eit innslag heilt? <span id="genrep"></span></p>
+<p>Kart: © Kartverket (CC BY 4.0). Kjeldekode og data: <a href="https://github.com/hausnes/norgerundt">github.com/hausnes/norgerundt</a>.</p>
+</details>
+</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
@@ -100,6 +125,9 @@ const fold=s=>s.toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o').replace(/å
 const mmss=s=>{s=Math.round(s);const m=Math.floor(s/60);return m+':'+String(s%60).padStart(2,'0')};
 const fmtDate=d=>{const [y,m,dd]=d.split('-').map(Number);return dd+'. '+['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'][m-1]+' '+y};
 let P=[],E=[],SEG=[],sel=-1,shown=60,hits=[];
+// Innmelding av rettingar. Fyll inn Google-skjemaet sine felt-ID-ar (entry.NNN) når skjemaet er klart; tom url = berre GitHub.
+const GH='https://github.com/hausnes/norgerundt/issues/new';
+const FORM={url:'',type:'',episode:'',innslag:'',stad_no:''};
 const NORWAY=[[57.9,4.5],[71.2,31.2]];
 const dark=()=>document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
 const map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:3,maxZoom:18,worldCopyJump:false}).fitBounds(NORWAY,{padding:[8,8]});
@@ -168,7 +196,7 @@ function list(){
   $('res').innerHTML=eps.slice(0,shown).map(ei=>{
     const e=E[ei],hs=byEp.get(ei);
     return '<article class="ep"><h3><a href="https://tv.nrk.no/serie/norge-rundt/'+e.y+'/'+encodeURIComponent(e.id)+'" target="_blank" rel="noopener">'+esc(fmtDate(e.d))+'</a><span class="who">'+esc(e.p||'')+'</span></h3><ul>'+
-    e.segs.map(s=>'<li class="'+(hs.has(s)?'hit':'')+'"><span class="t">'+mmss(s.a)+'</span><span>'+(s.p>=0?'<button type="button" class="pl" data-p="'+s.p+'">'+hl(s.t,toks)+'</button>':hl(s.t,toks))+'</span></li>').join('')+'</ul></article>';
+    e.segs.map((s,si)=>'<li class="'+(hs.has(s)?'hit':'')+'"><span class="t">'+mmss(s.a)+'</span><span>'+(s.p>=0?'<button type="button" class="pl" data-p="'+s.p+'">'+hl(s.t,toks)+'</button>':'<span>'+hl(s.t,toks)+'</span>')+'<button type="button" class="rep" data-e="'+ei+'" data-s="'+si+'" aria-expanded="false">Meld feil / legg til</button>'+(s.n?'<span class="note">'+hl(s.n,toks)+'</span>':'')+'</span></li>').join('')+'</ul></article>';
   }).join('');
   $('more').hidden=eps.length<=shown;
   $('more').textContent='Vis fleire ('+(eps.length-shown).toLocaleString('nb')+' episodar til)';
@@ -181,7 +209,27 @@ function pick(i){
   render();
 }
 
-$('res').addEventListener('click',ev=>{const b=ev.target.closest('.pl');if(b)pick(+b.dataset.p)});
+function reportLinks(e,s){
+  const pl=s&&s.p>=0?P[s.p]:null;
+  const v={type:s?'':'Innslag som manglar i arkivet',episode:e?e.id:'',innslag:s?fmtDate(e.d)+' – '+s.t:'',stad_no:pl?pl[0]+(pl[3]&&pl[3]!==pl[0]?', '+pl[3]:''):(s?'(ingen stad)':'')};
+  const gq=new URLSearchParams({template:'korreksjon.yml',title:'[Korreksjon] '+(v.innslag||'Nytt innslag')});
+  for(const k of ['episode','innslag','stad_no'])if(v[k])gq.set(k,v[k]);
+  if(v.type)gq.set('type',v.type);
+  let h='';
+  if(FORM.url){const fq=new URLSearchParams({usp:'pp_url'});for(const k of ['type','episode','innslag','stad_no'])if(FORM[k]&&v[k])fq.set(FORM[k],v[k]);h+='<a href="'+esc(FORM.url+'?'+fq)+'" target="_blank" rel="noopener">Via skjema (utan konto)</a>'}
+  h+='<a href="'+esc(GH+'?'+gq)+'" target="_blank" rel="noopener">Via GitHub</a>';
+  return h;
+}
+$('res').addEventListener('click',ev=>{
+  const b=ev.target.closest('.pl');if(b){pick(+b.dataset.p);return}
+  const r=ev.target.closest('.rep');if(!r)return;
+  const li=r.closest('li'),open=li.querySelector('.rp');
+  if(open){open.remove();r.setAttribute('aria-expanded','false');return}
+  const e=E[+r.dataset.e],s=e.segs[+r.dataset.s];
+  const d=document.createElement('div');d.className='rp';d.innerHTML='<span>Kva er feil eller manglar?</span>'+reportLinks(e,s);
+  li.append(d);r.setAttribute('aria-expanded','true');
+});
+$('genrep').innerHTML='Meld det inn: '+reportLinks(null,null).replace(/<a /g,'<a style="text-decoration:underline" ');
 $('selx').onclick=()=>pick(-1);
 $('more').onclick=()=>{shown+=60;list()};
 let tmr;$('q').addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(render,180)});
@@ -196,7 +244,7 @@ const ro=new ResizeObserver(()=>map.invalidateSize());ro.observe($('map'));
     P=await getJSON('places.json','stader');
     const raw=await getJSON('episodes.json','arkivet');
     E=raw.map(r=>({id:r[0],d:r[1],y:r[2],p:r[3],segs:[]}));
-    E.forEach((e,ei)=>{e.f=fold(e.p+' '+fmtDate(e.d)+' '+e.d);for(const [t,a,p] of raw[ei][4]){const pl=p>=0?P[p]:null;const s={e:ei,t,a,p,f:fold(t+' '+(pl?pl[0]+' '+pl[3]+' '+pl[4]:''))};e.segs.push(s);SEG.push(s)}});
+    E.forEach((e,ei)=>{e.f=fold(e.p+' '+fmtDate(e.d)+' '+e.d);for(const [t,a,p,n] of raw[ei][4]){const pl=p>=0?P[p]:null;const s={e:ei,t,a,p,n:n||'',f:fold(t+' '+(n||'')+' '+(pl?pl[0]+' '+pl[3]+' '+pl[4]:''))};e.segs.push(s);SEG.push(s)}});
     const yrs=E.map(e=>e.y);$('y0').value=$('y0').min=$('y1').min=Math.min(...yrs);$('y1').value=$('y0').max=$('y1').max=Math.max(...yrs);
     const h=location.hash.slice(1);
     if(/^[A-Z]{4}\d{8}$/.test(h)){const e=E.find(e=>e.id===h);if(e)$('q').value=e.d}

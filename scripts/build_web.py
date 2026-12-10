@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Lagar docs/episodes.json og docs/places.json frå data/episodes.json + data/places.json.
 
-episodes.json: [[id, dato, sesongår, programleiar, [[tittel, sekund, stadindeks|-1], ...]], ...]
+episodes.json: [[id, dato, sesongår, programleiar, [[tittel, sekund, stadindeks|-1, notat?], ...]], ...]
+
+Manuelle rettingar i data/corrections.json går føre den automatiske plasseringa.
 places.json:   [[namn, lat, lon, kommune, fylke, gjetta(0/1)], ...]
 """
 import json, re, pathlib, sys
@@ -24,7 +26,18 @@ def secs(iso):
 def main():
     eps = json.loads((ROOT / "data/episodes.json").read_text())
     geo = json.loads((ROOT / "data/places.json").read_text())
+    corr_file = ROOT / "data/corrections.json"
+    corr = json.loads(corr_file.read_text()) if corr_file.exists() else {}
+    seg_fix, name_fix = corr.get("innslag", {}), corr.get("stadnamn", {})
+    used = set()
     places, pidx, out = [], {}, []
+
+    def as_geo(fix):
+        """Stad frå korreksjonsfila: {"namn", "lat", "lon", "kommune"?, "fylke"?} eller null (= ingen stad)."""
+        if fix is None:
+            return None
+        return {"name": fix["namn"], "lat": fix["lat"], "lon": fix["lon"],
+                "kommune": fix.get("kommune", ""), "fylke": fix.get("fylke", "")}
     for e in sorted(eps.values(), key=lambda e: (e["date"], e["id"])):
         segs = []
         for s in e["segs"]:
@@ -33,6 +46,13 @@ def main():
                 continue
             raw = place_part(t)
             g = geo.get(raw) if raw and raw.lstrip("~").lower() not in SKIP else None
+            if raw and raw.lstrip("~") in name_fix:
+                g = as_geo(name_fix[raw.lstrip("~")]); used.add("stadnamn:" + raw.lstrip("~"))
+            fix = seg_fix.get(f'{e["id"]}|{t}', {})
+            if fix:
+                used.add(f'{e["id"]}|{t}')
+            if "stad" in fix:
+                g = as_geo(fix["stad"])
             pi = -1
             if isinstance(g, dict):
                 key = (g["name"], g["lat"], g["lon"])
@@ -40,11 +60,17 @@ def main():
                     pidx[key] = len(places)
                     places.append([g["name"], g["lat"], g["lon"], g.get("kommune", ""), g.get("fylke", ""), 1 if g.get("guess") else 0])
                 pi = pidx[key]
-            segs.append([t, secs(s.get("at")), pi])
+            row = [t, secs(s.get("at")), pi]
+            if fix.get("notat"):
+                row.append(fix["notat"])
+            segs.append(row)
         out.append([e["id"], e["date"], e["year"], ", ".join(e["people"]), segs])
     w = ROOT / "docs"
     (w / "episodes.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in out) + "\n]\n")
     (w / "places.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in places) + "\n]\n")
+    for k in list(seg_fix) + ["stadnamn:" + k for k in name_fix]:
+        if k not in used:
+            print("ÅTVARING: korreksjon treffer ikkje noko innslag:", k)
     n = sum(len(r[4]) for r in out)
     placed = sum(1 for r in out for s in r[4] if s[2] >= 0)
     print(f"{len(out)} episodar, {n} innslag, {placed} plassert ({placed*100//n} %), {len(places)} stader")

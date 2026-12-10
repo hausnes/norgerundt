@@ -1,0 +1,9 @@
+{
+  "_forklaring": "Manuelle rettingar som går føre den automatiske plasseringa. 'innslag' er nøkla på 'EPISODE-ID|innslagstittel' (nøyaktig som på sida). 'stad' kan setjast med koordinatar (finn dei t.d. på norgeskart.no). 'notat' blir vist under innslaget og er søkbart. 'stadnamn' rettar eit stadnamn overalt det er brukt (nøkkel = teksten før kolon i titlane).",
+  "innslag": {
+    "FREP43001780|Osa: Nye arbeidsplasser": {
+      "notat": "Bedrifta Miljødesign i Osa vart besøkt."
+    }
+  },
+  "stadnamn": {}
+}

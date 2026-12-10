@@ -1,0 +1,44 @@
+name: Rett eller legg til
+description: Meld frå om feil stad, manglande stad, eller kunnskap om eit innslag (personar, bedrifter, gardsnamn …)
+title: "[Korreksjon] "
+labels: ["korreksjon"]
+body:
+  - type: markdown
+    attributes:
+      value: Takk for hjelpa! Felta under er fylte ut automatisk når du kjem frå kartet. Fyll ut det du veit.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Kva gjeld det?
+      options:
+        - Feil stad på kartet
+        - Innslaget manglar stad
+        - Tilleggsinfo (personar, bedrifter, gardsnamn …)
+        - Innslag som manglar i arkivet
+        - Anna
+    validations:
+      required: true
+  - type: input
+    id: episode
+    attributes:
+      label: Episode-ID
+      description: T.d. FREP43001780
+  - type: input
+    id: innslag
+    attributes:
+      label: Innslag
+      description: Dato og tittel på innslaget
+  - type: input
+    id: stad_no
+    attributes:
+      label: Stad på kartet no
+  - type: input
+    id: rett_stad
+    attributes:
+      label: Rett stad
+      description: Stadnamn og kommune, eller lenkje frå norgeskart.no
+  - type: textarea
+    id: info
+    attributes:
+      label: Tilleggsinfo eller kommentar
+      description: Det du skriv her kan bli lagt til som søkbar tekst på innslaget.
