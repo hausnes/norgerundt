@@ -82,9 +82,11 @@ footer details{max-width:75ch}
 footer summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:15px;min-height:32px}
 footer ul{padding-left:1.2em;margin:8px 0}
 footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-top:1px solid var(--rule)}
-@media(max-width:600px){.ctl label.grow{flex-basis:100%}.ep li{grid-template-columns:auto minmax(0,1fr)}.rep{grid-column:2;justify-self:start}}
+@media(max-width:600px){.legend{display:none}.ctl label.grow{flex-basis:100%}.ep li{grid-template-columns:auto minmax(0,1fr)}.rep{grid-column:2;justify-self:start}}
 @media(max-width:600px) and (hover:hover){.rep{display:none}.ep li:hover .rep,.rep[aria-expanded=true]{display:inline}}
-@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.mapwrap{position:relative;height:62svh;min-height:380px;border-right:0}}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.mapwrap{position:relative;height:42svh;min-height:280px;border-right:0}}
+.jump{display:none}
+@media(max-width:820px){.jump:not([hidden]){display:inline-flex;align-items:center;gap:8px;position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:1100;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--pin);color:#fff;font-weight:800;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.28)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -94,7 +96,7 @@ footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-t
 <p>Kvart innslag i NRK-arkivet frå 1976, plassert der det vart laga. Søk på stad, tema eller programleiar, eller klikk på ein prikk. Klikk på eit innslag for å sjå det på NRK TV.</p>
 </header>
 <form class="ctl" id="f" role="search">
-<label class="grow">Søk i innslag<input id="q" type="search" placeholder="t.d. Osa, fløtar, Kari Bay Haugen" autocomplete="off"></label>
+<label class="grow">Søk i innslag<input id="q" type="search" enterkeyhint="search" placeholder="t.d. Osa, fløtar, Kari Bay Haugen" autocomplete="off"></label>
 <label class="yr">Frå år<input id="y0" type="number" inputmode="numeric" min="1976" max="2026" value="1976"></label>
 <label class="yr">Til år<input id="y1" type="number" inputmode="numeric" min="1976" max="2026" value="2026"></label>
 <button type="button" id="reset">Nullstill</button>
@@ -104,6 +106,7 @@ footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-t
 <div id="map" aria-label="Kart over Noreg med innslag"></div>
 <div class="legend" id="legend">Lastar kart og arkiv …</div>
 </div>
+<button type="button" id="jump" class="jump" hidden></button>
 <section class="list" aria-live="polite">
 <div id="sel"><span>Stad: <b id="seln"></b> <span id="selk"></span></span><button type="button" id="selx">Vis alle stader</button></div>
 <p id="sum">Lastar arkivet …</p>
@@ -209,7 +212,7 @@ function render(){
     const p=P[i],on=i===sel;
     const m=L.circleMarker([p[1],p[2]],{radius:on?rad(n)+3:rad(n),color:on?c:'#fff',weight:on?3:1,fillColor:on?ink:c,fillOpacity:on?1:.6})
       .bindTooltip(p[0]+(p[3]&&p[3]!==p[0]?' ('+p[3]+')':'')+' · '+n+' innslag',{direction:'top',offset:[0,-4]})
-      .on('click',()=>pick(i===sel?-1:i)).addTo(layer);
+      .on('click',()=>{const ni=i===sel?-1:i;pick(ni);if(ni>=0)toList()}).addTo(layer);
     marks.push([m,n,on]);markByP.set(i,m);
   });
   hits=strong.concat(showWeak?weak:[]);shown=60;
@@ -220,6 +223,7 @@ function render(){
   $('sum').textContent=nb(hits.length)+' innslag i '+nb(nEp)+(nEp===1?' episode':' episodar')+(sel<0?', '+nb(cnt.size)+(cnt.size===1?' stad':' stader')+' på kartet':'');
   $('legend').textContent='Prikkstorleik = tal på innslag. Zoom inn for detaljar.';
   list();
+  updateJump();
 }
 
 function hl(text,toks){
@@ -278,6 +282,21 @@ function list(){
   $('more').textContent='Vis fleire ('+left.toLocaleString('nb')+' episodar til)';
 }
 
+// Mobil: lista ligg under kartet. Skroll dit etter eit tydeleg val (prikk, «Søk»-tasten),
+// og vis ein fast knapp nedst så lenge lista er under skjermkanten.
+const narrow=matchMedia('(max-width:820px)');
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+function toList(){if(narrow.matches)$('sum').scrollIntoView({behavior:calm.matches?'auto':'smooth',block:'start'})}
+let listBelow=false;
+function updateJump(){
+  const n=hits.length,b=$('jump');
+  b.hidden=!(narrow.matches&&listBelow&&n>0);
+  b.textContent='Sjå '+n.toLocaleString('nb')+' treff ↓';
+}
+const jumpObs=new IntersectionObserver(([en])=>{listBelow=!en.isIntersecting&&en.boundingClientRect.top>0;updateJump()});
+jumpObs.observe($('sum'));
+narrow.addEventListener('change',updateJump);
+
 function pick(i){
   sel=i;
   if(i>=0){const p=P[i];$('seln').textContent=p[0];$('selk').textContent=[p[3],p[4]].filter(Boolean).join(', ')+(p[5]?' (stad gjetta frå tittelen)':'');$('sel').style.display='flex';map.flyTo([p[1],p[2]],Math.max(map.getZoom(),10),{duration:.6})}
@@ -307,11 +326,12 @@ $('res').addEventListener('click',ev=>{
   li.append(d);r.setAttribute('aria-expanded','true');
 });
 $('genrep').innerHTML='Meld det inn: '+reportLinks(null,null).replace(/<a /g,'<a style="text-decoration:underline" ');
+$('jump').onclick=toList;
 $('selx').onclick=()=>pick(-1);
 $('more').onclick=()=>{shown+=60;list()};
 let tmr;$('q').addEventListener('input',()=>{clearTimeout(tmr);wide=false;tmr=setTimeout(render,180)});
 $('y0').addEventListener('change',render);$('y1').addEventListener('change',render);
-$('f').addEventListener('submit',ev=>{ev.preventDefault();render()});
+$('f').addEventListener('submit',ev=>{ev.preventDefault();$('q').blur();render();toList()});
 $('reset').onclick=()=>{$('q').value='';wide=false;$('y0').value=$('y0').min;$('y1').value=$('y1').max;sel=-1;$('sel').style.display='none';map.flyToBounds(NORWAY,{duration:.6});render()};
 map.on('zoomend',()=>{for(const [m,n,on] of marks)m.setRadius(on?rad(n)+3:rad(n))});
 const ro=new ResizeObserver(()=>map.invalidateSize());ro.observe($('map'));
