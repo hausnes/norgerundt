@@ -10,7 +10,7 @@ import json, re, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from geocode import place_part, SKIP  # noqa: E402
+from geocode import place_part, candidates, SKIP  # noqa: E402
 
 FILLER = re.compile(r"^(vignett|mellomstikk|avslutning|åpning|konkurranse|god helg|rulletekst|norge rundt\s*\d|intro\b|programslutt|slutt$)", re.I)
 
@@ -46,6 +46,9 @@ def main():
                 continue
             raw = place_part(t)
             g = geo.get(raw) if raw and raw.lstrip("~").lower() not in SKIP else None
+            if isinstance(g, dict) and g.get("kind") != "region":
+                # Vis namnet slik det står i tittelen («Selbu»), ikkje treffet i Kartverket («Selbu kirke»)
+                g = dict(g, name=candidates(raw.lstrip("~"))[0])
             if raw and raw.lstrip("~") in name_fix:
                 g = as_geo(name_fix[raw.lstrip("~")]); used.add("stadnamn:" + raw.lstrip("~"))
             fix = seg_fix.get(f'{e["id"]}|{t}', {})

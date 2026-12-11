@@ -5,5 +5,132 @@
       "notat": "Bedrifta Miljødesign i Osa vart besøkt."
     }
   },
-  "stadnamn": {}
+  "stadnamn": {
+    "Nordsjøen": {
+      "namn": "Nordsjøen",
+      "lat": 59.0,
+      "lon": 3.0,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Barentshavet": {
+      "namn": "Barentshavet",
+      "lat": 73.0,
+      "lon": 32.0,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Stadhavet": {
+      "namn": "Stadhavet",
+      "lat": 62.2,
+      "lon": 4.9,
+      "kommune": "Stad",
+      "fylke": "Vestland"
+    },
+    "Ekofisk": {
+      "namn": "Ekofisk-feltet",
+      "lat": 56.55,
+      "lon": 3.21,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Ekofisk-feltet": {
+      "namn": "Ekofisk-feltet",
+      "lat": 56.55,
+      "lon": 3.21,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Ekofisk-Feltet": {
+      "namn": "Ekofisk-feltet",
+      "lat": 56.55,
+      "lon": 3.21,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Gullfaks": {
+      "namn": "Gullfaks-feltet",
+      "lat": 61.18,
+      "lon": 2.19,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Osebergfeltet": {
+      "namn": "Oseberg-feltet",
+      "lat": 60.49,
+      "lon": 2.83,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Statfjord A": {
+      "namn": "Statfjord-feltet",
+      "lat": 61.26,
+      "lon": 1.85,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Troll A-plattformen": {
+      "namn": "Troll A-plattformen",
+      "lat": 60.64,
+      "lon": 3.73,
+      "kommune": "",
+      "fylke": ""
+    },
+    "Hopen / Bjørnøya": {
+      "namn": "Hopen",
+      "lat": 76.53,
+      "lon": 25.0,
+      "kommune": "Svalbard",
+      "fylke": ""
+    },
+    "Trollfjorden": {
+      "namn": "Trollfjorden",
+      "lat": 68.36,
+      "lon": 14.94,
+      "kommune": "Hadsel",
+      "fylke": "Nordland"
+    },
+    "Tinnsjøen": {
+      "namn": "Tinnsjøen",
+      "lat": 59.9,
+      "lon": 8.9,
+      "kommune": "Tinn",
+      "fylke": "Telemark"
+    },
+    "Bodøsjøen": {
+      "namn": "Bodøsjøen",
+      "lat": 67.27,
+      "lon": 14.36,
+      "kommune": "Bodø",
+      "fylke": "Nordland"
+    },
+    "Hopen": {
+      "namn": "Hopen",
+      "lat": 76.53,
+      "lon": 25.0,
+      "kommune": "Svalbard",
+      "fylke": ""
+    },
+    "Vigeland / Mandal": {
+      "namn": "Vigeland",
+      "lat": 58.09,
+      "lon": 7.3,
+      "kommune": "Lindesnes",
+      "fylke": "Agder"
+    },
+    "Øye i Valdres": {
+      "namn": "Øye",
+      "lat": 61.08,
+      "lon": 8.4,
+      "kommune": "Vang",
+      "fylke": "Innlandet"
+    },
+    "Kvaløya / Lenvik": {
+      "namn": "Kvaløya",
+      "lat": 69.7,
+      "lon": 18.55,
+      "kommune": "Tromsø",
+      "fylke": "Troms"
+    }
+  }
 }

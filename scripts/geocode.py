@@ -13,7 +13,7 @@ API = "https://api.kartverket.no/stedsnavn/v1/sted"
 
 # Lågare tal = betre kandidat
 PRIORITY = [
-    "By", "Kommune", "Tettsted", "Tettsteddel", "Bygdelag (bygd)", "Fylke",
+    "By", "Kommune", "Annen administrativ inndeling", "Tettsted", "Tettsteddel", "Bygdelag (bygd)", "Fylke",
     "Øy", "Øy i sjø", "Landskapsområde", "Fjellområde", "Dal", "Fjord", "Halvøy",
     "Grend", "Bydel", "Øygruppe", "Øygruppe i sjø", "Fiskevær", "Tettbebyggelse",
     "Nasjonalpark", "Innsjø", "Elv", "Vik", "Fjell", "Havn", "Skog", "Bruk", "Gard",
@@ -78,7 +78,8 @@ def place_part(title):
 
 
 def candidates(raw):
-    """Lagar søkjeformer og eventuelle kvalifikatorar ('Ulvik, Hardanger', 'Botnen i Hardanger')."""
+    """Lagar søkjeform og kvalifikatorar ('Ulvik, Hardanger', 'Botnen i Hardanger', 'Fjærholmen / Tønsberg').
+    Kvalifikatorane er hjelp til å velje mellom like namn, ikkje krav."""
     s = re.sub(r"\s+", " ", raw).strip(" .")
     parts = re.split(r"\s*(?:,|/| - | – | og )\s*", s)
     first = parts[0]
@@ -103,7 +104,7 @@ def lookup(name):
 
 def best(name, quals):
     key = name.lower()
-    if key in MANUAL and not quals:
+    if key in MANUAL:  # regionar og kjende stader er eintydige
         la, lo, nm = MANUAL[key]
         return {"lat": la, "lon": lo, "name": nm, "kind": "region", "kommune": "", "fylke": ""}
     hits = lookup(name)
@@ -117,9 +118,12 @@ def best(name, quals):
         kom = [k["kommunenavn"].lower() for k in (h.get("kommuner") or [])]
         fyl = [f["fylkesnavn"].lower() for f in (h.get("fylker") or [])]
         qmatch = any(q in kom or any(q in f for f in fyl) or (q in MANUAL) for q in quals)
-        # Same namn som kommunen (Andøy/Andøya, Ulvik) tyder som regel på den kjende staden
-        kmatch = any(key.startswith(k[:4]) and k[:4] for k in kom) and RANK.get(h["navneobjekttype"], 99) < 13
-        score = (0 if qmatch else 1, 0 if kmatch else 1, RANK.get(h["navneobjekttype"], 99), i)
+        # Ligg treffet i ein kommune med same namn (Selbu kirke i Selbu), er det nesten alltid rett stad.
+        # Prefiks (Andøya i Andøy) tel òg, men berre for tydelege stadtypar.
+        rank = RANK.get(h["navneobjekttype"], 99)
+        kscore = 0 if key in kom else (1 if any(k[:4] and key.startswith(k[:4]) for k in kom) and rank < 13 else 2)
+        # Ved likt: stader som strekkjer seg over fleire kommunar (store øyar, fjordar) er oftast dei kjende
+        score = (0 if qmatch else 1, kscore, rank, -len(kom), i)
         good.append((score, h, kom, fyl))
     if not good:
         if key in MANUAL:
@@ -128,7 +132,15 @@ def best(name, quals):
         return None
     good.sort(key=lambda g: g[0])
     score, h, kom, fyl = good[0]
-    if score[2] == 99 and not quals:
+    if score[2] >= 13 and score[1] != 0:
+        # Usikkert treff (gard, bruk, vik …): sjå om det finst ein kommune med namnet
+        kh = [x for x in (lookup(name + " kommune") or []) if x["navneobjekttype"] == "Kommune"]
+        if kh:
+            h = kh[0]
+            kom = [k["kommunenavn"].lower() for k in (h.get("kommuner") or [])]
+            score = (score[0], 0, RANK["Kommune"], 0, 0)
+            good = [(score, h, kom, [])] + good
+    if score[2] == 99 and score[1] == 2 and not quals:
         return None  # berre obskure treff (adresser o.l.) – for usikkert
     # Med kvalifikator til ein region (t.d. "i Hardanger"): vel treff nærast regionen
     if quals and score[0] == 1:
