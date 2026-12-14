@@ -4,7 +4,8 @@
 episodes.json: [[id, dato, sesongår, programleiar, [[tittel, sekund, stadindeks|-1, notat?], ...]], ...]
 
 Manuelle rettingar i data/corrections.json går føre den automatiske plasseringa.
-places.json:   [[namn, lat, lon, kommune, fylke, gjetta(0/1)], ...]
+places.json:   [[namn, lat, lon, kommune, fylke, kjelde], ...]
+               kjelde: 0 = tittel, 1 = gjetta frå tittel, 2 = undertekstar (data/subs_places.json, berre sikre treff)
 """
 import json, re, pathlib, sys
 
@@ -29,6 +30,8 @@ def main():
     corr_file = ROOT / "data/corrections.json"
     corr = json.loads(corr_file.read_text()) if corr_file.exists() else {}
     seg_fix, name_fix = corr.get("innslag", {}), corr.get("stadnamn", {})
+    subs_file = ROOT / "data/subs_places.json"
+    subs = json.loads(subs_file.read_text()) if subs_file.exists() else {}
     used = set()
     places, pidx, out = [], {}, []
 
@@ -51,6 +54,11 @@ def main():
                 g = dict(g, name=candidates(raw.lstrip("~"))[0])
             if raw and raw.lstrip("~") in name_fix:
                 g = as_geo(name_fix[raw.lstrip("~")]); used.add("stadnamn:" + raw.lstrip("~"))
+            if not isinstance(g, dict):
+                sp = subs.get(f'{e["id"]}|{t}')
+                if sp and sp.get("sikker"):
+                    g = {"name": sp["namn"], "lat": sp["lat"], "lon": sp["lon"], "kommune": sp["kommune"],
+                         "fylke": sp["fylke"], "src": 2}
             fix = seg_fix.get(f'{e["id"]}|{t}', {})
             if fix:
                 used.add(f'{e["id"]}|{t}')
@@ -58,10 +66,11 @@ def main():
                 g = as_geo(fix["stad"])
             pi = -1
             if isinstance(g, dict):
-                key = (g["name"], g["lat"], g["lon"])
+                src = g.get("src") or (1 if g.get("guess") else 0)
+                key = (g["name"], g["lat"], g["lon"], src)
                 if key not in pidx:
                     pidx[key] = len(places)
-                    places.append([g["name"], g["lat"], g["lon"], g.get("kommune", ""), g.get("fylke", ""), 1 if g.get("guess") else 0])
+                    places.append([g["name"], g["lat"], g["lon"], g.get("kommune", ""), g.get("fylke", ""), src])
                 pi = pidx[key]
             row = [t, secs(s.get("at")), pi]
             if fix.get("notat"):
@@ -76,7 +85,8 @@ def main():
             print("ÅTVARING: korreksjon treffer ikkje noko innslag:", k)
     n = sum(len(r[4]) for r in out)
     placed = sum(1 for r in out for s in r[4] if s[2] >= 0)
-    print(f"{len(out)} episodar, {n} innslag, {placed} plassert ({placed*100//n} %), {len(places)} stader")
+    from_subs = sum(1 for r in out for s in r[4] if s[2] >= 0 and places[s[2]][5] == 2)
+    print(f"{len(out)} episodar, {n} innslag, {placed} plassert ({placed*100//n} %, av dei {from_subs} frå undertekstar), {len(places)} stader")
 
 
 if __name__ == "__main__":

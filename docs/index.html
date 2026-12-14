@@ -120,9 +120,9 @@ footer{font-size:13px;color:var(--mute);padding:16px max(3vw,16px) 28px;border-t
 <p>Dette er ei uoffisiell oversikt og har ikkje noko med NRK å gjere. Episodane ligg på <a href="https://tv.nrk.no/serie/norge-rundt">tv.nrk.no</a>.</p>
 <ul>
 <li><b>Kjelde:</b> innslagsmerka (tittel og tidskode) i NRK sitt opne programdata for kvar episode.</li>
-<li><b>Plassering:</b> stader er funne automatisk med Kartverket sitt stadnamn-API, ut frå teksten før kolon i innslagstittelen («Osa: Nye arbeidsplasser»).</li>
-<li><b>Dekning:</b> om lag halvparten av innslaga har stad på kartet. Frå rundt 2010 har titlane sjeldan stadnamn, så kartet er tynt for nyare år. Alle innslag er likevel søkbare som tekst.</li>
-<li><b>Kjende feil:</b> stadnamn som finst fleire stader (Bø, Nes, Sand …) kan hamne feil. Stader som er gjetta ut frå tittelen, er merkte når du vel dei.</li>
+<li><b>Plassering:</b> stader er funne automatisk med Kartverket sitt stadnamn-API, ut frå teksten før kolon i innslagstittelen («Osa: Nye arbeidsplasser»). Når tittelen ikkje har stadnamn (det gjeld dei fleste innslag etter 2010), er staden henta frå det som blir sagt i innslaget, ut frå NRK sine undertekstar. Berre treff som verkar sikre, er tekne med.</li>
+<li><b>Dekning:</b> mange innslag manglar framleis stad, særleg mellomstikk og innslag der staden berre står som tekst på skjermen. Alle innslag er likevel søkbare som tekst.</li>
+<li><b>Kjende feil:</b> stadnamn som finst fleire stader (Bø, Nes, Sand …) kan hamne feil. Stader som er gjetta ut frå tittelen eller henta frå undertekstane, er merkte når du vel dei. Undertekstane kan òg gi feil stad når ein annan stad blir nemnd tydeleg i innslaget.</li>
 <li><b>Rettingar:</b> trykk «Meld feil / legg til» ved eit innslag. Du kan òg melde frå om personar, bedrifter eller andre ting du veit om innslaget. Slikt blir søkbart når det er lagt inn.</li>
 </ul>
 <p>Manglar eit innslag heilt? <span id="genrep"></span></p>
@@ -299,7 +299,7 @@ narrow.addEventListener('change',updateJump);
 
 function pick(i){
   sel=i;
-  if(i>=0){const p=P[i];$('seln').textContent=p[0];$('selk').textContent=[p[3],p[4]].filter(Boolean).join(', ')+(p[5]?' (stad gjetta frå tittelen)':'');$('sel').style.display='flex';map.flyTo([p[1],p[2]],Math.max(map.getZoom(),10),{duration:.6})}
+  if(i>=0){const p=P[i];$('seln').textContent=p[0];$('selk').textContent=[p[3],p[4]].filter(Boolean).join(', ')+(p[5]===1?' (stad gjetta frå tittelen)':p[5]===2?' (stad henta frå det som blir sagt i innslaget)':'');$('sel').style.display='flex';map.flyTo([p[1],p[2]],Math.max(map.getZoom(),10),{duration:.6})}
   else $('sel').style.display='none';
   render();
 }
