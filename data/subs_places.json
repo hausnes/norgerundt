@@ -1,0 +1,6995 @@
+{
+"DVNR04000118|Dinosaur": {
+"fylke": "Vestland",
+"kommune": "Stad",
+"lat": 61.9068,
+"lon": 5.9932,
+"namn": "Eid kommune",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04000118|Radio Nordkapp": {
+"fylke": "Finnmark",
+"kommune": "Nordkapp",
+"lat": 70.9781,
+"lon": 25.9747,
+"namn": "Nordkapp",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04000118|Vaktmester": {
+"fylke": "Østfold",
+"kommune": "Moss",
+"lat": 59.4063,
+"lon": 10.693,
+"namn": "Rygge kommune",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04000218|Barnehage fikk beverfamile som nabo": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04000218|Hvalerbåten klinkes": {
+"fylke": "Østfold",
+"kommune": "Hvaler",
+"lat": 59.0281,
+"lon": 11.0311,
+"namn": "Hvaler kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04000218|Lette ski fra Burfjord": {
+"fylke": "Troms",
+"kommune": "Kvænangen",
+"lat": 69.938,
+"lon": 22.052,
+"namn": "Burfjord",
+"sikker": true,
+"type": "Tettbebyggelse"
+},
+"DVNR04000218|Syverkiosken": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"DVNR04000318|Gavedetektiv": {
+"fylke": "Nordland",
+"kommune": "Sømna",
+"lat": 65.3675,
+"lon": 12.1977,
+"namn": "Berg",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04000318|Motorfrelst kantor i Rakkestad": {
+"fylke": "Østfold",
+"kommune": "Rakkestad",
+"lat": 59.4218,
+"lon": 11.3518,
+"namn": "Rakkestad",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04000418|Gjetarhundmesterskap": {
+"fylke": "",
+"kommune": "",
+"lat": 62.6,
+"lon": 7.4,
+"namn": "Møre og Romsdal",
+"sikker": false,
+"type": "region"
+},
+"DVNR04000418|Maler seg ut av sorgen": {
+"fylke": "Telemark",
+"kommune": "Notodden",
+"lat": 59.5594,
+"lon": 9.2585,
+"namn": "Notodden",
+"sikker": true,
+"type": "By"
+},
+"DVNR04000418|Reodor Felgenklubb": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4522,
+"lon": 5.8572,
+"namn": "Førde",
+"sikker": false,
+"type": "By"
+},
+"DVNR04000518|Alpakka": {
+"fylke": "Buskerud",
+"kommune": "Sigdal",
+"lat": 60.0459,
+"lon": 9.6367,
+"namn": "Sigdal",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04000518|Boblefotball": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"DVNR04000518|Danskefergen Skagen": {
+"fylke": "Buskerud",
+"kommune": "Drammen",
+"lat": 59.7439,
+"lon": 10.2045,
+"namn": "Drammen",
+"sikker": false,
+"type": "By"
+},
+"DVNR04000518|Tyventyven": {
+"fylke": "Østfold",
+"kommune": "Indre Østfold",
+"lat": 59.5515,
+"lon": 11.3359,
+"namn": "Eidsberg",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04000618|Atombombevask": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": false,
+"type": "By"
+},
+"DVNR04000618|Gravrøys på Giske": {
+"fylke": "Møre og Romsdal",
+"kommune": "Giske",
+"lat": 62.5007,
+"lon": 6.1347,
+"namn": "Giske kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04000618|Tromsdans": {
+"fylke": "Troms",
+"kommune": "Ibestad",
+"lat": 68.7787,
+"lon": 17.1766,
+"namn": "Ibestad kommune",
+"sikker": false,
+"type": "Kommune"
+},
+"DVNR04000718|VInterseilere": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": false,
+"type": "By"
+},
+"DVNR04000818|Lannem Silje": {
+"fylke": "Innlandet",
+"kommune": "Dovre",
+"lat": 61.9875,
+"lon": 9.2556,
+"namn": "Dovre",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04000818|Stand-up": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04000918|Handyscooter": {
+"fylke": "Telemark",
+"kommune": "Vinje",
+"lat": 59.5692,
+"lon": 7.989,
+"namn": "Vinje",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04000918|Hoing": {
+"fylke": "Innlandet",
+"kommune": "Vågå",
+"lat": 61.8756,
+"lon": 9.0957,
+"namn": "Vågå",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04001018|ACDC på aldershjemmet": {
+"fylke": "Buskerud",
+"kommune": "Flesberg",
+"lat": 59.9463,
+"lon": 9.5472,
+"namn": "Bråta",
+"sikker": true,
+"type": "Bruk"
+},
+"DVNR04001018|Den siste fra Shetlandsgjengen": {
+"fylke": "",
+"kommune": "",
+"lat": 59.0,
+"lon": 3.0,
+"namn": "Nordsjøen",
+"sikker": true,
+"type": "retta"
+},
+"DVNR04001018|Nakensnegle-safari (mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.8,
+"lon": 6.0,
+"namn": "Vestlandet",
+"sikker": false,
+"type": "region"
+},
+"DVNR04001218|Isbadende turister": {
+"fylke": "",
+"kommune": "",
+"lat": 68.5,
+"lon": 16.0,
+"namn": "Nord-Noreg",
+"sikker": false,
+"type": "region"
+},
+"DVNR04001218|Persetorsk og Røykerumpe (mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"DVNR04001218|Stavanger Pearls": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"DVNR04001318|Lyset på Trænafestivalen": {
+"fylke": "Nordland",
+"kommune": "Træna",
+"lat": 66.5016,
+"lon": 12.0965,
+"namn": "Træna",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04001318|Pappa kommer": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.5692,
+"lon": 6.4836,
+"namn": "Jølster kommune",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04001318|Skøytetur på Malmefjorden": {
+"fylke": "Møre og Romsdal",
+"kommune": "Molde",
+"lat": 62.7375,
+"lon": 7.1591,
+"namn": "Molde",
+"sikker": true,
+"type": "By"
+},
+"DVNR04001418|Fluekasting på vinteren": {
+"fylke": "Innlandet",
+"kommune": "Sør-Odal",
+"lat": 60.2269,
+"lon": 11.8074,
+"namn": "Sander",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04001418|Hjemmebutikk": {
+"fylke": "Rogaland",
+"kommune": "Sokndal",
+"lat": 58.3975,
+"lon": 6.2955,
+"namn": "Sletten",
+"sikker": false,
+"type": "Fjell"
+},
+"DVNR04001418|Stjernebesøk på Møglestu": {
+"fylke": "Agder",
+"kommune": "Lillesand",
+"lat": 58.2598,
+"lon": 8.3611,
+"namn": "Møglestu",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04001418|Vindtunnelen på Voss (mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Voss",
+"lat": 60.6278,
+"lon": 6.4183,
+"namn": "Voss kommune",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04001518|Fra tømmer til kjøkken (mellomstikk)": {
+"fylke": "Innlandet",
+"kommune": "Stor-Elvdal",
+"lat": 61.572,
+"lon": 11.0476,
+"namn": "Stor-Elvdal",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04001518|Hei!": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.3148,
+"lon": 12.2637,
+"namn": "Innbygda",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04001518|Smedkunst": {
+"fylke": "Buskerud",
+"kommune": "Øvre Eiker",
+"lat": 59.7708,
+"lon": 9.9099,
+"namn": "Hokksund",
+"sikker": true,
+"type": "By"
+},
+"DVNR04001618|Blinde kjører snøskuter": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": true,
+"type": "By"
+},
+"DVNR04001618|Spillsamling": {
+"fylke": "Møre og Romsdal",
+"kommune": "Volda",
+"lat": 62.1468,
+"lon": 6.068,
+"namn": "Volda kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04001618|Volvo Duettbursdag": {
+"fylke": "Troms",
+"kommune": "Harstad - Hárstták",
+"lat": 68.8011,
+"lon": 16.5441,
+"namn": "Harstad",
+"sikker": false,
+"type": "By"
+},
+"DVNR04001718|Brøyting av Tindevegen (mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Årdal",
+"lat": 61.3089,
+"lon": 7.8028,
+"namn": "Øvre Årdal",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04001718|Geitekjøtt og opera": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"DVNR04001718|Maihaugskogen": {
+"fylke": "Innlandet",
+"kommune": "Løten",
+"lat": 60.7885,
+"lon": 11.3276,
+"namn": "Maihaugen",
+"sikker": false,
+"type": "Bruk"
+},
+"DVNR04001718|Rekefjordens venner": {
+"fylke": "Rogaland",
+"kommune": "Sokndal",
+"lat": 58.3395,
+"lon": 6.2606,
+"namn": "Rekefjord",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04001818|Hardanger fartøyvernsenter (mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.35,
+"lon": 6.55,
+"namn": "Hardanger",
+"sikker": false,
+"type": "region"
+},
+"DVNR04001818|Ysting i Aurland": {
+"fylke": "Vestland",
+"kommune": "Aurland",
+"lat": 60.9055,
+"lon": 7.1873,
+"namn": "Aurland kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04001918|Hestelykke": {
+"fylke": "Innlandet",
+"kommune": "Elverum",
+"lat": 60.8819,
+"lon": 11.5623,
+"namn": "Elverum",
+"sikker": true,
+"type": "By"
+},
+"DVNR04001918|Melkeautomat": {
+"fylke": "Innlandet",
+"kommune": "Åsnes",
+"lat": 60.657,
+"lon": 12.2244,
+"namn": "Kilneset",
+"sikker": false,
+"type": "Bruk"
+},
+"DVNR04001918|Nordlandsbunad": {
+"fylke": "Nordland",
+"kommune": "Vefsn",
+"lat": 65.8411,
+"lon": 13.2003,
+"namn": "Vefsn",
+"sikker": false,
+"type": "Kommune"
+},
+"DVNR04001918|Syrer syr bunad": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4522,
+"lon": 5.8572,
+"namn": "Førde",
+"sikker": false,
+"type": "By"
+},
+"DVNR04002118|FOTOSAFARI": {
+"fylke": "Møre og Romsdal",
+"kommune": "Smøla",
+"lat": 63.4597,
+"lon": 8.0115,
+"namn": "Smøla kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04002118|Lirekassemannen": {
+"fylke": "Telemark",
+"kommune": "Seljord",
+"lat": 59.4848,
+"lon": 8.6302,
+"namn": "Seljord",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04002118|Pianodrømmen": {
+"fylke": "Troms",
+"kommune": "Harstad - Hárstták",
+"lat": 68.8011,
+"lon": 16.5441,
+"namn": "Harstad",
+"sikker": false,
+"type": "By"
+},
+"DVNR04002118|På kattehotell (mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Øygarden",
+"lat": 60.5143,
+"lon": 4.9122,
+"namn": "Øygarden kommune",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04002218|Frelsessoldaten": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.2808,
+"lon": 5.3054,
+"namn": "Karmøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04002218|Fullriggeren Sørlandet": {
+"fylke": "",
+"kommune": "",
+"lat": 58.2,
+"lon": 8.0,
+"namn": "Sørlandet",
+"sikker": false,
+"type": "region"
+},
+"DVNR04002218|Jan Mayen-veteraner på tur med Polarstar": {
+"fylke": "",
+"kommune": "",
+"lat": 71.0,
+"lon": -8.5,
+"namn": "Jan Mayen",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04002218|Norge Rundt med fødebilen": {
+"fylke": "Møre og Romsdal",
+"kommune": "Volda",
+"lat": 62.1468,
+"lon": 6.068,
+"namn": "Volda kommune",
+"sikker": false,
+"type": "Kommune"
+},
+"DVNR04002318|Fjellbrent kaffe": {
+"fylke": "Møre og Romsdal",
+"kommune": "Rauma",
+"lat": 62.5778,
+"lon": 7.7923,
+"namn": "Isfjorden",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04002318|Hytte på en dag (mellomstikk)": {
+"fylke": "Nordland",
+"kommune": "Rødøy",
+"lat": 66.4913,
+"lon": 13.2932,
+"namn": "Sørfjorden",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04002318|Løypedugnad": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": false,
+"type": "fast"
+},
+"DVNR04002318|Silkeflagget": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.8877,
+"lon": 10.8336,
+"namn": "Østensjø",
+"sikker": true,
+"type": "Gard"
+},
+"DVNR04002418|Fuglekasse": {
+"fylke": "Innlandet",
+"kommune": "Kongsvinger",
+"lat": 60.1905,
+"lon": 11.9977,
+"namn": "Kongsvinger",
+"sikker": true,
+"type": "By"
+},
+"DVNR04002418|Loppis": {
+"fylke": "Rogaland",
+"kommune": "Eigersund",
+"lat": 58.4525,
+"lon": 6.0018,
+"namn": "Egersund",
+"sikker": false,
+"type": "By"
+},
+"DVNR04002418|Modellfly": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"DVNR04002618|ACDC på aldershjem": {
+"fylke": "Buskerud",
+"kommune": "Flesberg",
+"lat": 59.9463,
+"lon": 9.5472,
+"namn": "Bråta",
+"sikker": false,
+"type": "Bruk"
+},
+"DVNR04002618|Boblefotball": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"DVNR04002618|Isdans": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"DVNR04002618|Volvo Duett": {
+"fylke": "Buskerud",
+"kommune": "Ringerike",
+"lat": 60.1659,
+"lon": 10.2558,
+"namn": "Hønefoss",
+"sikker": true,
+"type": "By"
+},
+"DVNR04003418|Fra blæretang til smykker": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": true,
+"type": "By"
+},
+"DVNR04003418|Julenisse samling": {
+"fylke": "Finnmark",
+"kommune": "Gamvik",
+"lat": 71.0414,
+"lon": 27.8513,
+"namn": "Mehamn",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04003418|Stian haiker fra Førde til Bergen (mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04003418|Søstrer i nittiåra på fjelltur": {
+"fylke": "Vestland",
+"kommune": "Stad",
+"lat": 61.9068,
+"lon": 5.9932,
+"namn": "Eid kommune",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04003518|Dalen Hotell": {
+"fylke": "",
+"kommune": "",
+"lat": 59.4,
+"lon": 8.4,
+"namn": "Telemark",
+"sikker": false,
+"type": "region"
+},
+"DVNR04003518|Munch-museet tar form (mellomstikk)": {
+"fylke": "Buskerud",
+"kommune": "Ringerike",
+"lat": 60.3227,
+"lon": 9.8494,
+"namn": "Bjørvika",
+"sikker": true,
+"type": "Vik"
+},
+"DVNR04003518|Ridder Ola": {
+"fylke": "Telemark",
+"kommune": "Bamble",
+"lat": 59.1035,
+"lon": 9.5619,
+"namn": "Herre",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04003518|Sportsklubben Jarl": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 58.9446,
+"lon": 5.7447,
+"namn": "Hillevåg",
+"sikker": false,
+"type": "Bydel"
+},
+"DVNR04003618|M/S Henrik Ibsen": {
+"fylke": "Telemark",
+"kommune": "Skien",
+"lat": 59.2096,
+"lon": 9.609,
+"namn": "Skien",
+"sikker": true,
+"type": "By"
+},
+"DVNR04003618|Rikt dyreliv i Sørmarka": {
+"fylke": "Buskerud",
+"kommune": "Sigdal",
+"lat": 59.9131,
+"lon": 9.6983,
+"namn": "Sørmarka",
+"sikker": false,
+"type": "Skog"
+},
+"DVNR04003618|Tinnemyra": {
+"fylke": "Telemark",
+"kommune": "Notodden",
+"lat": 59.5594,
+"lon": 9.2585,
+"namn": "Notodden",
+"sikker": true,
+"type": "By"
+},
+"DVNR04003718|102-åring strikker grytekluter": {
+"fylke": "Troms",
+"kommune": "Karlsøy",
+"lat": 69.9618,
+"lon": 19.6181,
+"namn": "Karlsøy",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04003718|16-åring med eget firma": {
+"fylke": "Nordland",
+"kommune": "Sømna",
+"lat": 65.3675,
+"lon": 12.1977,
+"namn": "Berg",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04003718|Barnehage driver fiskeri": {
+"fylke": "Møre og Romsdal",
+"kommune": "Hustadvika",
+"lat": 62.8536,
+"lon": 7.1535,
+"namn": "Hustadvika",
+"sikker": false,
+"type": "Kommune"
+},
+"DVNR04003718|Steinblokka fra Halden som ble verdenskjent": {
+"fylke": "Østfold",
+"kommune": "Halden",
+"lat": 58.9934,
+"lon": 11.4595,
+"namn": "Iddefjorden",
+"sikker": true,
+"type": "Fjord"
+},
+"DVNR04003818|Klatrepianist": {
+"fylke": "Finnmark",
+"kommune": "Sør-Varanger",
+"lat": 69.464,
+"lon": 30.0826,
+"namn": "Bjørnsund",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04003818|Vinbonde i Sogn (mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Gulen, Hyllestad, Høyanger, Vik, Sogndal, Lærdal",
+"lat": 61.0839,
+"lon": 5.2972,
+"namn": "Sognefjorden",
+"sikker": true,
+"type": "Fjord"
+},
+"DVNR04003918|Koftestrikking": {
+"fylke": "Vestfold",
+"kommune": "Sandefjord",
+"lat": 59.1313,
+"lon": 10.2223,
+"namn": "Sandefjord",
+"sikker": false,
+"type": "By"
+},
+"DVNR04003918|Spraykunst": {
+"fylke": "Trøndelag",
+"kommune": "Trondheim",
+"lat": 63.4463,
+"lon": 10.4434,
+"namn": "Lade",
+"sikker": false,
+"type": "Bydel"
+},
+"DVNR04004018|Bibelmuseum": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"DVNR04004018|Makrellfiske (mellomstikk)": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": false,
+"type": "By"
+},
+"DVNR04004018|Ny steinbro": {
+"fylke": "Vestland",
+"kommune": "Kvam",
+"lat": 60.3698,
+"lon": 6.1434,
+"namn": "Kvam herad",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04004118|Grindbygg gammal byggetradisjon": {
+"fylke": "Rogaland",
+"kommune": "Suldal",
+"lat": 59.4604,
+"lon": 6.2152,
+"namn": "Sandsfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"DVNR04004118|Ny kurs for gammel båt": {
+"fylke": "Møre og Romsdal",
+"kommune": "Sula",
+"lat": 62.4408,
+"lon": 6.1914,
+"namn": "Langevåg",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04004118|Tore i tårnet": {
+"fylke": "",
+"kommune": "",
+"lat": 60.35,
+"lon": 6.55,
+"namn": "Hardanger",
+"sikker": false,
+"type": "region"
+},
+"DVNR04004118|Ung trener": {
+"fylke": "Nordland",
+"kommune": "Vefsn",
+"lat": 65.837,
+"lon": 13.1914,
+"namn": "Mosjøen",
+"sikker": true,
+"type": "By"
+},
+"DVNR04004218|7000 år gammelt tømmer": {
+"fylke": "Agder",
+"kommune": "Åmli",
+"lat": 58.8993,
+"lon": 8.4174,
+"namn": "Uvdalen",
+"sikker": false,
+"type": "Dal"
+},
+"DVNR04004218|94-åring får eiga oppsetning": {
+"fylke": "Møre og Romsdal",
+"kommune": "Vestnes",
+"lat": 62.6254,
+"lon": 7.087,
+"namn": "Vestnes",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04004218|Min hage": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04004218|Nye venner": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04004218|Stig Roar - husmor fra 1800-tallet": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04004318|Folkekjære Keipstein": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.2808,
+"lon": 5.3054,
+"namn": "Karmøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04004318|Mukampen": {
+"fylke": "Innlandet",
+"kommune": "Sel",
+"lat": 61.6345,
+"lon": 9.3374,
+"namn": "Mukampen",
+"sikker": true,
+"type": "Fjell"
+},
+"DVNR04004318|Yngvar Heitmann elsker veteranbiler": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.8862,
+"lon": 23.2038,
+"namn": "Eiby",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04004418|Byens mange ansikter": {
+"fylke": "Rogaland",
+"kommune": "Sandnes",
+"lat": 58.8509,
+"lon": 5.7408,
+"namn": "Sandnes",
+"sikker": true,
+"type": "By"
+},
+"DVNR04004418|Gamle kollegaer møtes på Gamle Mårøy": {
+"fylke": "Finnmark",
+"kommune": "Hammerfest",
+"lat": 70.7427,
+"lon": 23.1509,
+"namn": "Hønseby",
+"sikker": true,
+"type": "Grend"
+},
+"DVNR04004418|Jubilanter": {
+"fylke": "Trøndelag",
+"kommune": "Oppdal",
+"lat": 62.5943,
+"lon": 9.6912,
+"namn": "Oppdal",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04004418|Ski - stedet der pepperen gror": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.2499,
+"lon": 12.0442,
+"namn": "Henriks",
+"sikker": true,
+"type": "Bruk"
+},
+"DVNR04004518|Faren berget Norges gull": {
+"fylke": "Møre og Romsdal",
+"kommune": "Rauma",
+"lat": 62.5675,
+"lon": 7.6871,
+"namn": "Åndalsnes",
+"sikker": true,
+"type": "By"
+},
+"DVNR04004518|Fra jord til jord (mellomstikk)": {
+"fylke": "Trøndelag",
+"kommune": "Orkland",
+"lat": 63.2665,
+"lon": 9.8158,
+"namn": "Fannrem",
+"sikker": true,
+"type": "Tettbebyggelse"
+},
+"DVNR04004518|Lego er livet": {
+"fylke": "Innlandet",
+"kommune": "Sør-Odal",
+"lat": 60.2269,
+"lon": 11.8074,
+"namn": "Sander",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04004518|Traktorparade": {
+"fylke": "Innlandet",
+"kommune": "Vågå",
+"lat": 61.8756,
+"lon": 9.0957,
+"namn": "Vågå",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04004618|Båtbygger": {
+"fylke": "Nordland",
+"kommune": "Saltdal",
+"lat": 67.1002,
+"lon": 15.3909,
+"namn": "Rognan",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04004618|Gruvemuseum i Norddalen": {
+"fylke": "Møre og Romsdal",
+"kommune": "Fjord",
+"lat": 62.2991,
+"lon": 7.2614,
+"namn": "Norddal",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"DVNR04004618|Ullgrisar som høyrer på hip-hop": {
+"fylke": "Trøndelag",
+"kommune": "Ørland",
+"lat": 63.7524,
+"lon": 9.7179,
+"namn": "Ervik",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04004718|Båttur for tippoldemor": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04004718|Kunstsminke": {
+"fylke": "Trøndelag",
+"kommune": "Røros",
+"lat": 62.5743,
+"lon": 11.3834,
+"namn": "Plaassja",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04004818|Havplast": {
+"fylke": "Agder",
+"kommune": "Lillesand",
+"lat": 58.1712,
+"lon": 8.2459,
+"namn": "Høvåg",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04004818|Sein sauesanking": {
+"fylke": "Agder",
+"kommune": "Lyngdal",
+"lat": 58.2524,
+"lon": 7.3541,
+"namn": "Hunnedalen",
+"sikker": false,
+"type": "Skog"
+},
+"DVNR04004818|Turhytte": {
+"fylke": "Finnmark",
+"kommune": "Hammerfest",
+"lat": 70.6634,
+"lon": 23.6821,
+"namn": "Hammerfest",
+"sikker": true,
+"type": "By"
+},
+"DVNR04004918|Filmdivaer i Harstad": {
+"fylke": "Troms",
+"kommune": "Harstad - Hárstták",
+"lat": 68.8011,
+"lon": 16.5441,
+"namn": "Harstad",
+"sikker": false,
+"type": "By"
+},
+"DVNR04004918|Gamalt bakstejern er populært": {
+"fylke": "Møre og Romsdal",
+"kommune": "Fjord",
+"lat": 62.298,
+"lon": 7.2626,
+"namn": "Valldal",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04005018|Kari og kvalane": {
+"fylke": "Troms",
+"kommune": "Skjervøy",
+"lat": 70.0358,
+"lon": 20.9814,
+"namn": "Skjervøy",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04005018|Nikka lagar grisesylte": {
+"fylke": "Nordland",
+"kommune": "Vega",
+"lat": 65.6884,
+"lon": 11.8765,
+"namn": "Valldalen",
+"sikker": false,
+"type": "Dal"
+},
+"DVNR04005118|Kostymedesigner": {
+"fylke": "Nordland",
+"kommune": "Alstahaug",
+"lat": 66.0182,
+"lon": 12.6159,
+"namn": "Sandnessjøen",
+"sikker": false,
+"type": "By"
+},
+"DVNR04005118|Nissedommer": {
+"fylke": "Vestland",
+"kommune": "Sogndal",
+"lat": 61.4039,
+"lon": 6.7401,
+"namn": "Fjærland",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04005118|Ror til kirka": {
+"fylke": "Troms",
+"kommune": "Senja",
+"lat": 69.3419,
+"lon": 18.0898,
+"namn": "Bjorelvnes",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"DVNR04005218|ACDC på aldershjem": {
+"fylke": "Buskerud",
+"kommune": "Flesberg",
+"lat": 59.9463,
+"lon": 9.5472,
+"namn": "Bråta",
+"sikker": false,
+"type": "Bruk"
+},
+"DVNR04005218|Ida sminker seg": {
+"fylke": "Trøndelag",
+"kommune": "Røros",
+"lat": 62.5743,
+"lon": 11.3834,
+"namn": "Plaassja",
+"sikker": true,
+"type": "Tettsted"
+},
+"DVNR04005218|Isdans": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"DVNR04005218|Munchmuseet i Bjørvika": {
+"fylke": "Buskerud",
+"kommune": "Ringerike",
+"lat": 60.3227,
+"lon": 9.8494,
+"namn": "Bjørvika",
+"sikker": true,
+"type": "Vik"
+},
+"DVNR04005218|Slanger som kjæledyr": {
+"fylke": "Agder",
+"kommune": "Risør",
+"lat": 58.7206,
+"lon": 9.2342,
+"namn": "Risør",
+"sikker": true,
+"type": "By"
+},
+"DVNR04005218|Snøhotell": {
+"fylke": "Finnmark",
+"kommune": "Sør-Varanger",
+"lat": 69.7271,
+"lon": 30.045,
+"namn": "Kirkenes",
+"sikker": false,
+"type": "By"
+},
+"DVNR04005318|FrelsesGunnar": {
+"fylke": "Vestland",
+"kommune": "Stord",
+"lat": 59.7808,
+"lon": 5.4997,
+"namn": "Stord",
+"sikker": true,
+"type": "By"
+},
+"DVNR04005318|Jul med Anne B. Ragde (mellomstikk)": {
+"fylke": "Nordland",
+"kommune": "Røst",
+"lat": 67.5173,
+"lon": 12.1156,
+"namn": "Røst",
+"sikker": true,
+"type": "Kommune"
+},
+"DVNR04005318|Livet på fyret": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.3317,
+"lon": 5.3208,
+"namn": "Kråkenes",
+"sikker": false,
+"type": "Tettsted"
+},
+"DVNR04005318|Mannskor": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"DVNR04005318|Oksen Balder til Røst": {
+"fylke": "Nordland",
+"kommune": "Røst",
+"lat": 67.5173,
+"lon": 12.1156,
+"namn": "Røst",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000104|Eidfjord: Triatlon": {
+"fylke": "Vestland",
+"kommune": "Eidfjord",
+"lat": 60.4172,
+"lon": 7.1477,
+"namn": "Måbødalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04000104|Larsnes: Speaker-jenter": {
+"fylke": "Møre og Romsdal",
+"kommune": "Sande",
+"lat": 62.2071,
+"lon": 5.5713,
+"namn": "Larsnes",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000104|Oslo: Arsenal-barnehage": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.933,
+"lon": 10.5694,
+"namn": "Ranheim",
+"sikker": true,
+"type": "Bruk"
+},
+"PRHO04000104|Suldal: Fe til fjells": {
+"fylke": "Rogaland",
+"kommune": "Sandnes",
+"lat": 58.8509,
+"lon": 5.7408,
+"namn": "Sandnes",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000104|Sylane: innesnødd på fjellet": {
+"fylke": "Nordland",
+"kommune": "Røst",
+"lat": 67.5173,
+"lon": 12.1156,
+"namn": "Røst",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000104|Trondheim: Rosenborgdame": {
+"fylke": "Trøndelag",
+"kommune": "Trondheim",
+"lat": 63.4275,
+"lon": 10.53,
+"namn": "Ranheim",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04000105|Bergen: Animasjonsprosjekt": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000105|Lonestrand: Nepal i Norge": {
+"fylke": "Agder",
+"kommune": "Lindesnes",
+"lat": 58.0264,
+"lon": 7.4501,
+"namn": "Lindesnes",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000105|Stavanger: Toya 50 år": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000105|Stiklestad: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Stor-Elvdal",
+"lat": 61.5722,
+"lon": 11.0466,
+"namn": "Koppang",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04000106|Alta: Miljødetektiv": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000106|Bergen: Glassblåserverkstedet Glasshytten, programleder prøver seg som glassblåser": {
+"fylke": "Akershus",
+"kommune": "Lørenskog",
+"lat": 59.934,
+"lon": 10.953,
+"namn": "Kjenn",
+"sikker": false,
+"type": "Tettsteddel"
+},
+"PRHO04000106|Bergen: Glassblåserverkstedet Glasshytten, velkommen": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000106|Bergen: Moderne tinnsoldater": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000106|Setesdal: Togentusiast": {
+"fylke": "Agder",
+"kommune": "Valle",
+"lat": 59.2126,
+"lon": 7.5356,
+"namn": "Valle",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000106|Skrova: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Vågan",
+"lat": 68.2352,
+"lon": 14.5636,
+"namn": "Svolvær",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000106|Tjeldsund: Tovungan": {
+"fylke": "Troms",
+"kommune": "Dielddanuorri - Tjeldsund",
+"lat": 68.4504,
+"lon": 16.1248,
+"namn": "Kjerstad",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000204|Finnmark: Kirkeklokka i Honningsvåg": {
+"fylke": "Finnmark",
+"kommune": "Nordkapp",
+"lat": 70.9789,
+"lon": 25.9768,
+"namn": "Honningsvåg",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000204|Grimstad: Seiltur (Mellomstikk)": {
+"fylke": "Agder",
+"kommune": "Grimstad",
+"lat": 58.3405,
+"lon": 8.5934,
+"namn": "Grimstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000204|Horten: Vognmannen": {
+"fylke": "Vestfold",
+"kommune": "Horten",
+"lat": 59.4156,
+"lon": 10.4842,
+"namn": "Horten",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000204|Lillehammer: Møte med Kristoffer": {
+"fylke": "Troms",
+"kommune": "Lyngen",
+"lat": 69.7312,
+"lon": 19.8546,
+"namn": "Jægervatnet",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000204|Oslo: Byttering": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000205|Ålesund: Modellmaker": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000206|Elverum: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 68.2,
+"lon": 14.2,
+"namn": "Lofoten",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000206|Karmøy: Ingrid og Leif Ove Andsnes' pianolærer": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.2808,
+"lon": 5.3054,
+"namn": "Karmøy kommune",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04000206|Kristiansand: På skoleskipet Sjøkurs - skure dørk og klatretur i masta": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.2808,
+"lon": 5.3054,
+"namn": "Karmøy kommune",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04000206|Snåsa: 17. mai-bauta": {
+"fylke": "Trøndelag",
+"kommune": "Snåase - Snåsa",
+"lat": 64.2456,
+"lon": 12.3818,
+"namn": "Snåase",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04000304|Bardufoss: Hvor da? - Konkurranse": {
+"fylke": "Rogaland",
+"kommune": "Haugesund",
+"lat": 59.4138,
+"lon": 5.268,
+"namn": "Haugesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000304|Kragerø: Vaktmester lager kunst av søppel": {
+"fylke": "Telemark",
+"kommune": "Kragerø",
+"lat": 58.8693,
+"lon": 9.4149,
+"namn": "Kragerø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000305|Kristiansand: Hestekvinne": {
+"fylke": "Agder",
+"kommune": "Lindesnes",
+"lat": 58.3884,
+"lon": 7.5225,
+"namn": "Hestehagen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04000305|Sandefjord: Flipperspill": {
+"fylke": "Vestfold",
+"kommune": "Sandefjord",
+"lat": 59.1313,
+"lon": 10.2223,
+"namn": "Sandefjord",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000305|Skudeneshavn: Hvor da? - Konkurranse": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04000306|Bergen: Bergen Agilityklubb, velkommen og valpen Fanto over et møne": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000306|Bergen: Skipsreder Forland": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.2747,
+"lon": 5.4246,
+"namn": "Austevoll",
+"sikker": true,
+"type": "Gard"
+},
+"PRHO04000306|Brandbu: Flysimulator": {
+"fylke": "Innlandet, Akershus",
+"kommune": "Gran, Lunner, Jevnaker",
+"lat": 60.3666,
+"lon": 10.5286,
+"namn": "Hadeland",
+"sikker": false,
+"type": "Landskapsområde"
+},
+"PRHO04000306|Hankø: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Elverum",
+"lat": 60.8819,
+"lon": 11.5623,
+"namn": "Elverum",
+"sikker": false,
+"type": "By"
+},
+"PRHO04000306|Seljord: Andaktsbok": {
+"fylke": "Telemark",
+"kommune": "Seljord",
+"lat": 59.4848,
+"lon": 8.6302,
+"namn": "Seljord",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04000306|Vanvikan: Mattisgjengen": {
+"fylke": "Trøndelag",
+"kommune": "Trondheim, Frosta, Levanger, Verdal, Inderøy, Indre Fosen, Ørland, Orkland",
+"lat": 63.8192,
+"lon": 11.1078,
+"namn": "Trondheimsfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04000404|Bergen: Lanterner": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000404|Oslo: Kunst og spiseforstyrrelser": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.9239,
+"lon": 10.7536,
+"namn": "Akerselva",
+"sikker": false,
+"type": "Elv"
+},
+"PRHO04000404|Rakkestad flyplass: Eldste aktive flyger": {
+"fylke": "Østfold",
+"kommune": "Rakkestad",
+"lat": 59.4218,
+"lon": 11.3518,
+"namn": "Rakkestad",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04000404|Søgne: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000405|Oslo: Gammel mote": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9345,
+"lon": 23.0222,
+"namn": "Karl Johan",
+"sikker": true,
+"type": "Fjell"
+},
+"PRHO04000405|Tromsø: Hvor da? - Konkurranse": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.1499,
+"lon": 5.2571,
+"namn": "Skudeneshavn",
+"sikker": false,
+"type": "By"
+},
+"PRHO04000405|Tysnes: Rokk": {
+"fylke": "Vestland",
+"kommune": "Tysnes",
+"lat": 60.0058,
+"lon": 5.5002,
+"namn": "Tysnes",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000405|Tønsberg: Torgdamer": {
+"fylke": "Vestfold",
+"kommune": "Horten",
+"lat": 59.4156,
+"lon": 10.4842,
+"namn": "Horten",
+"sikker": false,
+"type": "By"
+},
+"PRHO04000406|Arendal: Apotekutstyr": {
+"fylke": "Agder",
+"kommune": "Arendal",
+"lat": 58.4612,
+"lon": 8.7669,
+"namn": "Arendal",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000406|Austbygde: Madrugada og sanghund (syngehund)": {
+"fylke": "",
+"kommune": "",
+"lat": 63.72,
+"lon": 8.75,
+"namn": "Frøya",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000406|Stavanger: Insektsamling": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 58.9033,
+"lon": 5.7299,
+"namn": "Gausel",
+"sikker": true,
+"type": "Bydel"
+},
+"PRHO04000406|Trondheim: Arkitekter og bading": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000406|Vanylven: Noahs ark": {
+"fylke": "",
+"kommune": "",
+"lat": 62.3,
+"lon": 6.4,
+"namn": "Sunnmøre",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000504|Arguineguin: Den norske Sjømannskirken (Mellomstikk)": {
+"fylke": "Innlandet",
+"kommune": "Gran",
+"lat": 60.3592,
+"lon": 10.5728,
+"namn": "Gran",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04000504|Oslo: Aloha Hemp": {
+"fylke": "Buskerud",
+"kommune": "Hemsedal",
+"lat": 60.8611,
+"lon": 8.5654,
+"namn": "Hemsedal",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000504|Rendalen: Overvintring i seterbu": {
+"fylke": "Nordland",
+"kommune": "Bindal",
+"lat": 65.2204,
+"lon": 12.4767,
+"namn": "Storlegda",
+"sikker": true,
+"type": "Dal"
+},
+"PRHO04000504|Trondheim: Per Wold": {
+"fylke": "Nordland",
+"kommune": "Meløy",
+"lat": 66.9664,
+"lon": 13.1214,
+"namn": "Grønfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04000504|Vøringsfossen: Hvor da? - Konkurranse": {
+"fylke": "Agder",
+"kommune": "Kristiansand",
+"lat": 58.0967,
+"lon": 7.8148,
+"namn": "Søgne",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04000505|Klepp: Arvid Mæland": {
+"fylke": "",
+"kommune": "",
+"lat": 58.75,
+"lon": 5.65,
+"namn": "Jæren",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000505|Luster: Dongerivesker": {
+"fylke": "Vestland",
+"kommune": "Luster",
+"lat": 61.4951,
+"lon": 7.6888,
+"namn": "Fortun",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000505|Trondheim: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000506|Bergen: Postordrebedriften Sparkjøp - avslutning": {
+"fylke": "Innlandet",
+"kommune": "Elverum",
+"lat": 60.8819,
+"lon": 11.5623,
+"namn": "Elverum",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000506|Bergen: Postordrebedriften Sparkjøp - velkommen": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000506|Gamvik: Hvor da? - konkurranse": {
+"fylke": "Vestland",
+"kommune": "Stad",
+"lat": 61.9122,
+"lon": 5.9856,
+"namn": "Nordfjordeid",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04000506|Hokksund: Mini-tanks (leketanks)": {
+"fylke": "Buskerud",
+"kommune": "Øvre Eiker",
+"lat": 59.7708,
+"lon": 9.9099,
+"namn": "Hokksund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000506|Husøy: Sheriff og indianer": {
+"fylke": "Vestfold",
+"kommune": "Tønsberg",
+"lat": 59.2384,
+"lon": 10.4647,
+"namn": "Husøy",
+"sikker": true,
+"type": "Øy i sjø"
+},
+"PRHO04000506|Longyearbyen: Svalbard Lutefisklag": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000506|Oslo: Danseskole": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000506|Suldal: Tønnebygger": {
+"fylke": "Rogaland",
+"kommune": "Suldal",
+"lat": 59.3374,
+"lon": 6.0266,
+"namn": "Jelsa",
+"sikker": false,
+"type": "Tettbebyggelse"
+},
+"PRHO04000604|Honningsvåg: Sparkguiding": {
+"fylke": "Finnmark",
+"kommune": "Nordkapp",
+"lat": 70.9789,
+"lon": 25.9768,
+"namn": "Honningsvåg",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000604|Jelsa i Ryfylke: Ocariner": {
+"fylke": "Rogaland",
+"kommune": "Suldal",
+"lat": 59.3374,
+"lon": 6.0266,
+"namn": "Jelsa",
+"sikker": true,
+"type": "Tettbebyggelse"
+},
+"PRHO04000604|Langeland i Gaular: Trugeorientering": {
+"fylke": "",
+"kommune": "",
+"lat": 61.45,
+"lon": 5.85,
+"namn": "Sunnfjord",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000604|Skudeneshavn: Hvor da? - Konkurranse": {
+"fylke": "Trøndelag",
+"kommune": "Trondheim",
+"lat": 63.4246,
+"lon": 10.4375,
+"namn": "Tyholt",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04000604|Stavanger Museum: Kjoleliv": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000604|Trondheim: Bymaler": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000604|Trondheim: NRK Tyholt (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000605|Bergen: Kirkebutikk": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000605|Stavanger: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000605|Sverige: Skibladner": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.7957,
+"lon": 10.6915,
+"namn": "Gjøvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000704|Kristiansand: Stålmannen": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000704|Lillesand: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000704|Mo i Rana: 91-årig malerinne": {
+"fylke": "Møre og Romsdal",
+"kommune": "Aure",
+"lat": 63.2785,
+"lon": 8.6427,
+"namn": "Romsdalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04000704|Ny i Bergen (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000704|Svalbard / Vats i Hallingdal: Isbjørnpreparering": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000704|Sætermoen: Natoplanker": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000705|Bergen: Bergen Travpark": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000705|Elverum: Urmaker": {
+"fylke": "Innlandet",
+"kommune": "Elverum",
+"lat": 60.8819,
+"lon": 11.5623,
+"namn": "Elverum",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000705|Hovden: Sesongarbeider": {
+"fylke": "Agder",
+"kommune": "Bykle",
+"lat": 59.5603,
+"lon": 7.3567,
+"namn": "Hovden",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04000705|Oslo: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000705|Vardø: Flysimulator": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": false,
+"type": "By"
+},
+"PRHO04000706|Gran: Pensjonatet Gjestfriheten": {
+"fylke": "Innlandet",
+"kommune": "Gran",
+"lat": 60.3412,
+"lon": 10.4067,
+"namn": "Grymyr",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000706|Norge rundt - mellomstikk": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000706|Trondheim: Seniorskøyteløper": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000804|Geilo: Hvor da? - Konkurranse": {
+"fylke": "Agder",
+"kommune": "Lillesand",
+"lat": 58.2495,
+"lon": 8.3772,
+"namn": "Lillesand",
+"sikker": false,
+"type": "By"
+},
+"PRHO04000804|Oslo: Skigåing i Oslo": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000804|Svelvikstrømmen: Livet på lekteren": {
+"fylke": "Buskerud",
+"kommune": "Drammen",
+"lat": 59.7439,
+"lon": 10.2045,
+"namn": "Drammen",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000804|Vegårshei: Røykbadstu": {
+"fylke": "Agder",
+"kommune": "Vegårshei",
+"lat": 58.7902,
+"lon": 8.7998,
+"namn": "Færsnes",
+"sikker": true,
+"type": "Bruk"
+},
+"PRHO04000804|Vinter i Oslo (mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000805|Gjesvær: Oteren": {
+"fylke": "Finnmark",
+"kommune": "Nordkapp",
+"lat": 71.0983,
+"lon": 25.3761,
+"namn": "Gjesvær",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04000805|Kleppestø: Hundemassør": {
+"fylke": "Vestland",
+"kommune": "Askøy",
+"lat": 60.4092,
+"lon": 5.226,
+"namn": "Askøy",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000805|Lofoten: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04000805|Åsnes: Fuglebrett": {
+"fylke": "Innlandet",
+"kommune": "Åsnes",
+"lat": 60.6136,
+"lon": 12.012,
+"namn": "Åsnes",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000904|Askøy: Porselensingeniør": {
+"fylke": "Vestland",
+"kommune": "Askøy",
+"lat": 60.4092,
+"lon": 5.226,
+"namn": "Askøy",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04000904|Bærum: Operadame": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000904|Levanger: Gammelt fotolaboratorium": {
+"fylke": "Trøndelag",
+"kommune": "Levanger",
+"lat": 63.7464,
+"lon": 11.2996,
+"namn": "Levanger",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000904|Oldervik: Simons sjark": {
+"fylke": "Troms",
+"kommune": "Tromsø",
+"lat": 69.7569,
+"lon": 19.6759,
+"namn": "Oldervik",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04000904|Sarpsborg: Hvor da? - Konkurranse": {
+"fylke": "Buskerud",
+"kommune": "Hol",
+"lat": 60.5337,
+"lon": 8.209,
+"namn": "Geilo",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04000904|Svinesund: Svinesundbroa": {
+"fylke": "Østfold",
+"kommune": "Halden",
+"lat": 59.1088,
+"lon": 11.3108,
+"namn": "Ringdalsfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04000905|Andebu: Skolemuseum": {
+"fylke": "Vestfold",
+"kommune": "Sandefjord",
+"lat": 59.3059,
+"lon": 10.1751,
+"namn": "Andebu",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04000905|Bergen: Minde Sjokolade AS (Mellomstikk)": {
+"fylke": "Akershus",
+"kommune": "Aurskog-Høland",
+"lat": 59.8134,
+"lon": 11.4677,
+"namn": "Sveits",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04000905|Haugesund: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 68.2,
+"lon": 14.2,
+"namn": "Lofoten",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000905|Langen i Sørmarka: Skøyter": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04000906|Amsterdam: Blomsterauksjonen i Aalsmeer - frakt": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04000906|Falkeid: Samleren - RundtomKringkasting": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 59.1676,
+"lon": 5.8301,
+"namn": "Falkeid",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04000906|Ipswich, England: Fotballjenter": {
+"fylke": "Telemark",
+"kommune": "Skien",
+"lat": 59.2096,
+"lon": 9.609,
+"namn": "Skien",
+"sikker": true,
+"type": "By"
+},
+"PRHO04000906|Lillehammer: Hvor da? - Konkurranse": {
+"fylke": "Trøndelag",
+"kommune": "Tydal",
+"lat": 63.0448,
+"lon": 11.6504,
+"namn": "Tydal",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001004|Alta: Alta Igloo Hotell (Mellomstikk)": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001004|Balsfjord: Hundesledetur": {
+"fylke": "Troms",
+"kommune": "Kvænangen",
+"lat": 70.0228,
+"lon": 22.0297,
+"namn": "Alta",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04001004|Kragerø: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001004|Porsgrunn: Rattkjelkebygger": {
+"fylke": "Telemark",
+"kommune": "Porsgrunn",
+"lat": 59.1317,
+"lon": 9.6466,
+"namn": "Porsgrunn",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001004|Risør: Lunsjbadere": {
+"fylke": "Agder",
+"kommune": "Risør",
+"lat": 58.7206,
+"lon": 9.2342,
+"namn": "Risør",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001004|Telemark: Isfiske i kragerøskjærgården": {
+"fylke": "Telemark",
+"kommune": "Kragerø",
+"lat": 58.8693,
+"lon": 9.4149,
+"namn": "Kragerø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001005|Arendal: Kroningsmeny": {
+"fylke": "Agder",
+"kommune": "Arendal",
+"lat": 58.456,
+"lon": 8.7565,
+"namn": "Strømsbu",
+"sikker": true,
+"type": "Tettbebyggelse"
+},
+"PRHO04001005|Bergen: Hvor da? - Konkurranse": {
+"fylke": "Rogaland",
+"kommune": "Haugesund",
+"lat": 59.4138,
+"lon": 5.268,
+"namn": "Haugesund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001005|Lomnessjøen: Gøy på isen": {
+"fylke": "Innlandet",
+"kommune": "Os",
+"lat": 62.2599,
+"lon": 11.7588,
+"namn": "Tufsingdalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04001005|Oslo / Lillehammer: Veteranhopper": {
+"fylke": "Innlandet",
+"kommune": "Lillehammer",
+"lat": 61.1151,
+"lon": 10.4663,
+"namn": "Lillehammer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001006|Alta: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Lillehammer",
+"lat": 61.1151,
+"lon": 10.4663,
+"namn": "Lillehammer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001006|Bjorøy: Havets delikatesser - skjell, strandkrabbe og kråkeboller": {
+"fylke": "",
+"kommune": "",
+"lat": 60.8,
+"lon": 6.0,
+"namn": "Vestlandet",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001006|Bjorøy: Havets delikatesser - åpne kamskjell": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.7957,
+"lon": 10.6915,
+"namn": "Gjøvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001006|Oslo: Ishockey": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.9223,
+"lon": 10.7582,
+"namn": "Grünerløkka",
+"sikker": false,
+"type": "Tettbebyggelse"
+},
+"PRHO04001006|Sortland: Barnekor": {
+"fylke": "Nordland",
+"kommune": "Sortland - Suortá",
+"lat": 68.6982,
+"lon": 15.4138,
+"namn": "Sortland",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001104|Norge Handelshøyskole: UKEN (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001104|Sande: Stoffdame": {
+"fylke": "",
+"kommune": "",
+"lat": 61.45,
+"lon": 5.85,
+"namn": "Sunnfjord",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001104|Tranøy: Kvalbåtkafe": {
+"fylke": "Troms",
+"kommune": "Senja",
+"lat": 69.1702,
+"lon": 17.7348,
+"namn": "Tranøy",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04001104|Valdres / Fagernes: Hvor da? - Konkurranse": {
+"fylke": "Telemark",
+"kommune": "Kragerø",
+"lat": 58.8693,
+"lon": 9.4149,
+"namn": "Kragerø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001104|Vestfold: Søpkelsesjakt i Larvik": {
+"fylke": "Vestfold",
+"kommune": "Larvik",
+"lat": 59.0533,
+"lon": 10.0352,
+"namn": "Larvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001105|Bardu: Hundekjøring (Mellomstikk)": {
+"fylke": "Troms",
+"kommune": "Bardu",
+"lat": 68.6424,
+"lon": 19.0859,
+"namn": "Altevatnet",
+"sikker": true,
+"type": "Innsjø"
+},
+"PRHO04001105|Bergen: Big Feet Orgelklubb": {
+"fylke": "Troms",
+"kommune": "Bardu",
+"lat": 68.8606,
+"lon": 18.3505,
+"namn": "Bardu",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001105|Kristiansand: Uten sko": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001105|Oldedalen: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001105|Oslo: Falk": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001105|Volda: Skomaker": {
+"fylke": "Møre og Romsdal",
+"kommune": "Volda",
+"lat": 62.1468,
+"lon": 6.068,
+"namn": "Volda kommune",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04001106|Gjøvik: Gjøvik Spelemannslag": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.7957,
+"lon": 10.6915,
+"namn": "Gjøvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001106|Mysen: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001106|Rauland: Norsk tradisjonsmat - pølsefest": {
+"fylke": "Akershus",
+"kommune": "Lørenskog",
+"lat": 59.934,
+"lon": 10.953,
+"namn": "Kjenn",
+"sikker": false,
+"type": "Tettsteddel"
+},
+"PRHO04001204|Bergen: I Holbergs fotspor (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001204|Kautokeino: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Nord-Aurdal",
+"lat": 60.9859,
+"lon": 9.2323,
+"namn": "Fagernes",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001204|Oppdal: Topptur-entusiastene": {
+"fylke": "Trøndelag",
+"kommune": "Oppdal",
+"lat": 62.5943,
+"lon": 9.6912,
+"namn": "Oppdal",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001204|Rebbenesøy: Rebusdame": {
+"fylke": "Troms",
+"kommune": "Karlsøy",
+"lat": 70.0523,
+"lon": 18.9306,
+"namn": "Rebbenes",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001204|Rømskog: Skogsdrift på gamlemåten": {
+"fylke": "Akershus",
+"kommune": "Aurskog-Høland",
+"lat": 59.7497,
+"lon": 11.8112,
+"namn": "Rømskog",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04001204|Vinje: Entreprenørbarnehage": {
+"fylke": "Telemark",
+"kommune": "Vinje",
+"lat": 59.7162,
+"lon": 8.0,
+"namn": "Rauland",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001206|Florø: Lappetepper til Litauen": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.5996,
+"lon": 5.0328,
+"namn": "Florø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001206|Frosta: Frostingen": {
+"fylke": "Trøndelag",
+"kommune": "Frosta",
+"lat": 63.5877,
+"lon": 10.7414,
+"namn": "Frosta",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001206|Gaular: Hvor da? - Konkurranse": {
+"fylke": "Trøndelag",
+"kommune": "Frosta",
+"lat": 63.5877,
+"lon": 10.7414,
+"namn": "Frosta",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04001206|Osterøy: Borge Garveri - avslutning": {
+"fylke": "Vestland",
+"kommune": "Osterøy",
+"lat": 60.5239,
+"lon": 5.5055,
+"namn": "Osterøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001206|Osterøy: Borge Garveri - intro ønskereprise": {
+"fylke": "Trøndelag",
+"kommune": "Snåase - Snåsa",
+"lat": 64.2456,
+"lon": 12.3818,
+"namn": "Snåase",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04001206|Osterøy: Borge Garveri - prat med direktør Johannes Borge": {
+"fylke": "Vestland",
+"kommune": "Osterøy",
+"lat": 60.5239,
+"lon": 5.5055,
+"namn": "Osterøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001206|Osterøy: Borge Garveri i Lonevåg - velkommen": {
+"fylke": "Vestland",
+"kommune": "Osterøy",
+"lat": 60.5239,
+"lon": 5.5055,
+"namn": "Osterøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001206|Tynset: Elghunder og opera (Elghund-audition)": {
+"fylke": "Innlandet",
+"kommune": "Tynset",
+"lat": 62.2752,
+"lon": 10.7855,
+"namn": "Tynset",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001304|Førde: Elevbedrift": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4522,
+"lon": 5.8572,
+"namn": "Førde",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001304|Hovden i Setesdal: Helikopterskole (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4522,
+"lon": 5.8572,
+"namn": "Førde",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001304|Stjørdal: Gevirkontrollør": {
+"fylke": "Trøndelag",
+"kommune": "Stjørdal",
+"lat": 63.4861,
+"lon": 11.2333,
+"namn": "Forradal",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001304|Ørsta: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4272,
+"lon": 5.9818,
+"namn": "Åsen",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04001305|Bergen: Skostredet (Mellomstikk)": {
+"fylke": "Møre og Romsdal",
+"kommune": "Molde",
+"lat": 62.7375,
+"lon": 7.1591,
+"namn": "Molde",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001305|Gaular: Skiløper": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4522,
+"lon": 5.8572,
+"namn": "Førde",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001305|Molde: Lightersamler": {
+"fylke": "Møre og Romsdal",
+"kommune": "Molde, Vestnes",
+"lat": 62.6195,
+"lon": 7.3671,
+"namn": "Romsdalsfjorden",
+"sikker": true,
+"type": "Fjord"
+},
+"PRHO04001305|Notodden: Kvinnehistorie": {
+"fylke": "Telemark",
+"kommune": "Notodden",
+"lat": 59.5594,
+"lon": 9.2585,
+"namn": "Notodden",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001305|Ålesund: Ålesundarkitekt": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001306|Bergen: Tom Erik snekrer skap, får faglig assistanse på Minde snekkeri": {
+"fylke": "Trøndelag",
+"kommune": "Tydal",
+"lat": 63.0073,
+"lon": 12.1844,
+"namn": "Sylan",
+"sikker": true,
+"type": "Fjellområde"
+},
+"PRHO04001306|Gjøvik: Tibetanerskolen": {
+"fylke": "Innlandet, Akershus",
+"kommune": "Eidsvoll, Hamar, Lillehammer, Gjøvik, Ringsaker, Stange, Østre Toten",
+"lat": 60.4806,
+"lon": 11.1954,
+"namn": "Mjøsa",
+"sikker": false,
+"type": "Innsjø"
+},
+"PRHO04001306|Stalheim: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.3256,
+"lon": 5.7953,
+"namn": "Gaular",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04001306|Sylan: Revejeger": {
+"fylke": "Trøndelag",
+"kommune": "Tydal",
+"lat": 63.0073,
+"lon": 12.1844,
+"namn": "Sylan",
+"sikker": false,
+"type": "Fjellområde"
+},
+"PRHO04001306|Tromsø: Hip Hop og hestepsykologi": {
+"fylke": "Nordland",
+"kommune": "Narvik",
+"lat": 68.4383,
+"lon": 17.4278,
+"namn": "Narvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001306|Åsen: Arns rike": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.4,
+"namn": "Trøndelag",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001404|Finnmark: Kjærlighet på finsk": {
+"fylke": "",
+"kommune": "",
+"lat": 70.0,
+"lon": 25.0,
+"namn": "Finnmark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001404|Gamlebyen i Oslo: Hvor da? - Konkurranse": {
+"fylke": "Troms",
+"kommune": "Tromsø",
+"lat": 69.8935,
+"lon": 18.6722,
+"namn": "Gåsvær",
+"sikker": false,
+"type": "Øy i sjø"
+},
+"PRHO04001404|Hallingdalsfjella: Snow trac-treff i Hallingdal": {
+"fylke": "Innlandet",
+"kommune": "Ringsaker",
+"lat": 60.8836,
+"lon": 10.9449,
+"namn": "Brumunddal",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001404|Solund: På jakt etter våren i havgapet (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Solund",
+"lat": 61.0739,
+"lon": 4.8388,
+"namn": "Sulen",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04001405|Bergen: Dukkenikkerne": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001405|Bodø: Trimdame": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001405|Finnmark: Scooter-jente": {
+"fylke": "Finnmark",
+"kommune": "Guovdageaidnu - Kautokeino",
+"lat": 69.0124,
+"lon": 23.041,
+"namn": "Guovdageaidnu",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001405|Luster: Bankbuss": {
+"fylke": "Vestland",
+"kommune": "Luster",
+"lat": 61.4951,
+"lon": 7.6888,
+"namn": "Fortun",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001405|Nordkapp: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.35,
+"lon": 6.55,
+"namn": "Hardanger",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001405|Vest-Agder: Veterantog på Setesdalbanen (Mellomstikk)": {
+"fylke": "Agder",
+"kommune": "Bykle",
+"lat": 59.5603,
+"lon": 7.3567,
+"namn": "Hovden",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001406|Eidsdal: Landhandel": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001406|Kongsberg: Bowling": {
+"fylke": "Buskerud",
+"kommune": "Kongsberg",
+"lat": 59.6635,
+"lon": 9.6474,
+"namn": "Kongsberg",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001406|Mandal: Sjonglører": {
+"fylke": "Agder",
+"kommune": "Lindesnes",
+"lat": 58.0268,
+"lon": 7.4535,
+"namn": "Mandal",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001406|Redningstjenesten i Bodø": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001406|Tana: Hundekjører": {
+"fylke": "Finnmark",
+"kommune": "Deatnu - Tana",
+"lat": 70.1998,
+"lon": 28.1847,
+"namn": "Deanu gielda",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04001505|Bergen: Spøkelse på Nordnes": {
+"fylke": "Trøndelag",
+"kommune": "Inderøy",
+"lat": 63.8649,
+"lon": 11.2438,
+"namn": "Nordnes",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04001505|Egersund: Fayanseforening": {
+"fylke": "Rogaland",
+"kommune": "Eigersund",
+"lat": 58.4525,
+"lon": 6.0018,
+"namn": "Egersund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001505|Selbu: Anne Get Your Gun": {
+"fylke": "Møre og Romsdal",
+"kommune": "Vanylven",
+"lat": 62.0589,
+"lon": 5.5973,
+"namn": "Mårset",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04001505|Stange: Gammel traktor": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.2592,
+"lon": 12.3174,
+"namn": "Engerdal",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04001505|Trysil: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Nordkapp",
+"lat": 70.9781,
+"lon": 25.9747,
+"namn": "Nordkapp",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04001505|Volda: Volda-katt": {
+"fylke": "Vestland",
+"kommune": "Askvoll",
+"lat": 61.3298,
+"lon": 5.1258,
+"namn": "Helle",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001506|Bergen: På jakt etter Varg Veum, Nordnes": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001506|Bergen: På jakt etter Varg Veum, Skansen": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001506|Bergen: På jakt etter Varg Veum, kontor og bar": {
+"fylke": "Telemark",
+"kommune": "Fyresdal",
+"lat": 59.2847,
+"lon": 8.094,
+"namn": "Veum",
+"sikker": false,
+"type": "Grend"
+},
+"PRHO04001506|Dale i Sunnfjord: Færøysk Jakob Sande": {
+"fylke": "Vestland",
+"kommune": "Fjaler",
+"lat": 61.3635,
+"lon": 5.4004,
+"namn": "Dale",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001506|Hurtigruten Nordstjernen": {
+"fylke": "Finnmark",
+"kommune": "Sør-Varanger",
+"lat": 69.7271,
+"lon": 30.045,
+"namn": "Kirkenes",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001604|Flåmsbanen: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.8,
+"lon": 6.0,
+"namn": "Vestlandet",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001604|Gol: Ung fjøsrøkter": {
+"fylke": "Buskerud",
+"kommune": "Gol",
+"lat": 60.7014,
+"lon": 8.9455,
+"namn": "Gol",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04001604|Lindås: Hjelmås Hestesenter (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001604|Oppland: Oppsynsmann på Snøhetta": {
+"fylke": "Troms",
+"kommune": "Bardu",
+"lat": 68.6894,
+"lon": 18.3277,
+"namn": "Snøhetta",
+"sikker": false,
+"type": "Fjell"
+},
+"PRHO04001604|Stavanger: Kråker i Mosvannsparken": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001605|Kautokeino / Tromsø: Reinkappkjøring": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001605|Lofoten: Refsvikhula (Mellomstikk)": {
+"fylke": "Nordland",
+"kommune": "Sortland - Suortá",
+"lat": 68.7212,
+"lon": 15.3915,
+"namn": "Ånstad",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04001605|Oppland: Krambu i Lesja": {
+"fylke": "Innlandet",
+"kommune": "Lesja",
+"lat": 62.1184,
+"lon": 8.8642,
+"namn": "Lesja",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04001605|Risør: Restaurering": {
+"fylke": "Agder",
+"kommune": "Tvedestrand",
+"lat": 58.6326,
+"lon": 9.1297,
+"namn": "Lyngør",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001605|Telemark: Morse": {
+"fylke": "Telemark",
+"kommune": "Bamble",
+"lat": 59.0007,
+"lon": 9.7487,
+"namn": "Langesund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001605|Vøringsfossen: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Rana",
+"lat": 66.2902,
+"lon": 13.5817,
+"namn": "Fallet",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001606|London: Bakeri med norsk brød": {
+"fylke": "Rogaland",
+"kommune": "Haugesund",
+"lat": 59.4138,
+"lon": 5.268,
+"namn": "Haugesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001606|Oslo: Kloakk": {
+"fylke": "Akershus",
+"kommune": "Asker",
+"lat": 59.7807,
+"lon": 10.497,
+"namn": "Slemmestad",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04001606|Sandnes: Sommerfuglpark": {
+"fylke": "",
+"kommune": "",
+"lat": 58.2,
+"lon": 8.0,
+"namn": "Sørlandet",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001606|Vågseidet: Hos sauebonde Ove Holmås, Celinas sauer": {
+"fylke": "Agder",
+"kommune": "Evje og Hornnes",
+"lat": 58.5857,
+"lon": 7.8036,
+"namn": "Evje",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001606|Vågseidet: Hos sauebonde Ove Holmås, villsau på beite": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001606|Ønskereprise: Dikteren Jimmy Øvredal fra Os - villmarkens sønn": {
+"fylke": "Vestland",
+"kommune": "Masfjorden",
+"lat": 60.8807,
+"lon": 5.6191,
+"namn": "Øvredalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04001704|Bergen: Ubåt-tokt med KNM Uthaug": {
+"fylke": "Møre og Romsdal",
+"kommune": "Sande",
+"lat": 62.2071,
+"lon": 5.5713,
+"namn": "Larsnes",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001704|Hareid: Pianostemmer": {
+"fylke": "Møre og Romsdal",
+"kommune": "Hareid",
+"lat": 62.3691,
+"lon": 6.0298,
+"namn": "Hareid",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001704|Larsnes: Solveig på sentralen": {
+"fylke": "Møre og Romsdal",
+"kommune": "Sande",
+"lat": 62.2071,
+"lon": 5.5713,
+"namn": "Larsnes",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001704|Stord: Hattedame": {
+"fylke": "Vestland",
+"kommune": "Etne, Stord, Kvinnherad",
+"lat": 59.6305,
+"lon": 5.9581,
+"namn": "Sunnhordland",
+"sikker": true,
+"type": "Landskapsområde"
+},
+"PRHO04001704|Toten: Oppfinner": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001705|Hovdebygda: Gulvet": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ørsta",
+"lat": 62.1844,
+"lon": 6.0869,
+"namn": "Hovdebygda",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001705|Lillehammer: Latteryoga": {
+"fylke": "Innlandet",
+"kommune": "Lillehammer",
+"lat": 61.1151,
+"lon": 10.4663,
+"namn": "Lillehammer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001706|Bergen / Fyllingsdalen: Norgesmester i ølbrygging": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 60.0918,
+"lon": 10.5946,
+"namn": "Fyllingsdalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04001706|Finnsnes: Finnsnes gård": {
+"fylke": "Troms",
+"kommune": "Senja",
+"lat": 69.2296,
+"lon": 17.981,
+"namn": "Finnsnes",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001706|Grip: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001706|Karasjok: Knivsmed Strømeng, vedlikehold": {
+"fylke": "Innlandet",
+"kommune": "Vestre Toten",
+"lat": 60.6877,
+"lon": 10.7505,
+"namn": "Toten",
+"sikker": false,
+"type": "Landskapsområde"
+},
+"PRHO04001706|Stavanger: Barokkmøbler": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 58.9659,
+"lon": 5.7138,
+"namn": "Eiganes",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04001706|Tjeldsund: Små feiere": {
+"fylke": "Troms",
+"kommune": "Dielddanuorri - Tjeldsund",
+"lat": 68.5835,
+"lon": 16.573,
+"namn": "Dielddanuori suohkan",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04001804|Drøbak: Hugo steinbitpappa": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04001804|Karasjok: Karaoke-dronning": {
+"fylke": "Finnmark",
+"kommune": "Kárášjohka - Karasjok",
+"lat": 69.4719,
+"lon": 25.5111,
+"namn": "Kárášjohka",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04001804|Larvik: Hvor da? - Konkurranse": {
+"fylke": "Agder",
+"kommune": "Farsund",
+"lat": 58.0948,
+"lon": 6.8047,
+"namn": "Farsund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001804|Oslo: Tannlegemuseum": {
+"fylke": "Agder",
+"kommune": "Lyngdal",
+"lat": 58.4198,
+"lon": 7.359,
+"namn": "Setesdalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04001805|Bergen: Ny programleder - John Skien": {
+"fylke": "Agder",
+"kommune": "Vennesla",
+"lat": 58.2687,
+"lon": 7.9724,
+"namn": "Vennesla",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001805|Fredrikstad: En hund etter ekorn": {
+"fylke": "Østfold",
+"kommune": "Fredrikstad",
+"lat": 59.2182,
+"lon": 10.9298,
+"namn": "Fredrikstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001805|Heidal: Blind sagemester": {
+"fylke": "Rogaland",
+"kommune": "Sauda",
+"lat": 59.697,
+"lon": 6.3654,
+"namn": "Heidal",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04001805|Longyearbyen: Bryllup på Svalbard": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001805|Svalbard: Hvor da? - Konkurranse": {
+"fylke": "Trøndelag",
+"kommune": "Røros",
+"lat": 62.5743,
+"lon": 11.3834,
+"namn": "Plaassja",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001805|Vevelstad: Fotokjendiser": {
+"fylke": "Nordland",
+"kommune": "Vevelstad",
+"lat": 65.7,
+"lon": 12.4392,
+"namn": "Vevelstad",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001805|Voss: Paraglider (Mellomstikk)": {
+"fylke": "Agder",
+"kommune": "Vennesla",
+"lat": 58.3396,
+"lon": 7.9732,
+"namn": "Jeppestøl",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04001805|Ålesund: Internasjonal kafe": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04001806|Finnmark: Vivaldi om våren": {
+"fylke": "",
+"kommune": "",
+"lat": 70.0,
+"lon": 25.0,
+"namn": "Finnmark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001806|Høylandet: Motorsagkurs for damer": {
+"fylke": "Trøndelag",
+"kommune": "Høylandet",
+"lat": 64.6276,
+"lon": 12.3004,
+"namn": "Høylandet",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001806|Kvinesdal: Knaben landhandel": {
+"fylke": "Agder",
+"kommune": "Kvinesdal",
+"lat": 58.6655,
+"lon": 7.0665,
+"namn": "Knaben",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001904|Bergen: Festdrakter og bunader (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Øygarden",
+"lat": 60.2366,
+"lon": 5.0795,
+"namn": "Sotra",
+"sikker": false,
+"type": "Øy i sjø"
+},
+"PRHO04001904|Bøverdalen: Hvor da? - Konkurranse": {
+"fylke": "Vestfold",
+"kommune": "Larvik",
+"lat": 59.0533,
+"lon": 10.0352,
+"namn": "Larvik",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001904|Fjørtofta: Postbud på Fjørtoft": {
+"fylke": "Møre og Romsdal",
+"kommune": "Haram",
+"lat": 62.6964,
+"lon": 6.3989,
+"namn": "Fjørtofta",
+"sikker": true,
+"type": "Øy i sjø"
+},
+"PRHO04001904|Oppland: Moteshow på Ringebu": {
+"fylke": "Innlandet",
+"kommune": "Ringebu",
+"lat": 61.5296,
+"lon": 10.1389,
+"namn": "Ringebu",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04001904|Sotra: Grand Prix-gutt": {
+"fylke": "Vestland",
+"kommune": "Øygarden",
+"lat": 60.2366,
+"lon": 5.0795,
+"namn": "Sotra",
+"sikker": true,
+"type": "Øy i sjø"
+},
+"PRHO04001904|Stavanger: Tango-Karlsen": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001905|Bergen: Helsesjekk for John Skien": {
+"fylke": "Telemark",
+"kommune": "Skien",
+"lat": 59.2096,
+"lon": 9.609,
+"namn": "Skien",
+"sikker": false,
+"type": "By"
+},
+"PRHO04001905|Sauda: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001905|Volda: Russeavis-samler": {
+"fylke": "Møre og Romsdal",
+"kommune": "Volda",
+"lat": 62.1468,
+"lon": 6.068,
+"namn": "Volda kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001905|Åmli: Bunadsjakt": {
+"fylke": "Agder",
+"kommune": "Åmli",
+"lat": 58.765,
+"lon": 8.4848,
+"namn": "Åmli",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04001906|Bli ny, hos shoppingveileder og frisør": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04001906|Bli ny, ny frisyre og prøving av briller": {
+"fylke": "",
+"kommune": "",
+"lat": 59.4,
+"lon": 8.4,
+"namn": "Telemark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04001906|Junkerdalen: Ugander i fjelltjeneste": {
+"fylke": "Nordland",
+"kommune": "Saltdal",
+"lat": 66.8097,
+"lon": 15.5715,
+"namn": "Junkerdal",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04001906|Kirkenes: Hvor da? - Konkurranse": {
+"fylke": "Trøndelag",
+"kommune": "Røros",
+"lat": 62.5743,
+"lon": 11.3834,
+"namn": "Plaassja",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04001906|Ønskereprise: Bambi II": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.4936,
+"lon": 5.1314,
+"namn": "Svanøy",
+"sikker": true,
+"type": "Gard"
+},
+"PRHO04002004|Oslo: Bislett": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04002004|Rogaland: Ny fane i Stavanger": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002004|Sør-Odal: Rosa-russ": {
+"fylke": "Innlandet",
+"kommune": "Sør-Odal",
+"lat": 60.2269,
+"lon": 11.8074,
+"namn": "Sander",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04002004|Ålesund: Nasjonalsang-fantom": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002005|Bergen: Idoler fra ungdomstiden (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.3799,
+"lon": 5.3129,
+"namn": "Gyldenpris",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04002005|Drammen: Sweet Mahal": {
+"fylke": "Buskerud",
+"kommune": "Drammen",
+"lat": 59.7439,
+"lon": 10.2045,
+"namn": "Drammen",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002005|Etnedal: Bustenskjold": {
+"fylke": "Innlandet",
+"kommune": "Etnedal",
+"lat": 60.8887,
+"lon": 9.6403,
+"namn": "Etnedal",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04002005|Mo i Rana: Hvor da? - Konkurranse": {
+"fylke": "Rogaland",
+"kommune": "Sauda",
+"lat": 59.6506,
+"lon": 6.3542,
+"namn": "Sauda",
+"sikker": false,
+"type": "By"
+},
+"PRHO04002005|Sokndal: Biltrial": {
+"fylke": "Rogaland",
+"kommune": "Sokndal",
+"lat": 58.3426,
+"lon": 6.2943,
+"namn": "Sokndal",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04002005|Stavanger: Hjemmekino": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002005|Ålesund: Kirsebærtre": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002006|Bergen: Buekorpset Skansens Bataljon, velkommen og Thor Øistein som trommeslager": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002006|Bjerkreim: Gitarbonde": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04002006|Klepp: Kirkebok på CD": {
+"fylke": "Rogaland",
+"kommune": "Klepp",
+"lat": 58.7557,
+"lon": 5.5864,
+"namn": "Horpestad",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04002006|Selbu: Radiosamler": {
+"fylke": "Trøndelag",
+"kommune": "Selbu",
+"lat": 63.2177,
+"lon": 11.0394,
+"namn": "Selbu",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04002006|Stavanger: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Sør-Varanger",
+"lat": 69.7271,
+"lon": 30.045,
+"namn": "Kirkenes",
+"sikker": false,
+"type": "By"
+},
+"PRHO04002006|Tromsø: Drilldamer": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002104|Basarkveld i Oldedalen": {
+"fylke": "Vestland",
+"kommune": "Stryn",
+"lat": 61.6911,
+"lon": 6.817,
+"namn": "Oldedalen",
+"sikker": true,
+"type": "Dal"
+},
+"PRHO04002104|Gullvasking": {
+"fylke": "Troms",
+"kommune": "Storfjord - Omasvuotna - Omasvuono",
+"lat": 69.1982,
+"lon": 20.7092,
+"namn": "Helligskogen",
+"sikker": true,
+"type": "Skog"
+},
+"PRHO04002104|To søsterhus": {
+"fylke": "Trøndelag",
+"kommune": "Steinkjer",
+"lat": 64.0148,
+"lon": 11.4954,
+"namn": "Steinkjer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002105|Drammen: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Rana",
+"lat": 66.3112,
+"lon": 14.14,
+"namn": "Rana",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04002105|Eikesdalen: Eikesdalsau": {
+"fylke": "Møre og Romsdal",
+"kommune": "Gjemnes",
+"lat": 62.9606,
+"lon": 8.032,
+"namn": "Hoem",
+"sikker": false,
+"type": "Grend"
+},
+"PRHO04002105|Jæren: Gamle traktorer (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 58.75,
+"lon": 5.65,
+"namn": "Jæren",
+"sikker": false,
+"type": "region"
+},
+"PRHO04002106|Askøy: Sardinfabrikken King Oscar på Davanger, samlebånd og etiketter": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.3155,
+"lon": 12.2642,
+"namn": "Trysil",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04002106|Jan Mayen: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04002106|Stavanger: Kystens riddere": {
+"fylke": "Rogaland",
+"kommune": "Stavanger, Tysvær",
+"lat": 59.2503,
+"lon": 5.6997,
+"namn": "Nedstrandsfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04002106|Trysil: Tømmerfløting i Ljørdalen": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.387,
+"lon": 12.6835,
+"namn": "Hol",
+"sikker": true,
+"type": "Bruk"
+},
+"PRHO04002204|Brandbu: Dåpskjoler": {
+"fylke": "Innlandet, Akershus",
+"kommune": "Gran, Lunner, Jevnaker",
+"lat": 60.3666,
+"lon": 10.5286,
+"namn": "Hadeland",
+"sikker": false,
+"type": "Landskapsområde"
+},
+"PRHO04002204|Magerøya: Gjesværstappan (Mellomstikk)": {
+"fylke": "Finnmark",
+"kommune": "Nordkapp",
+"lat": 71.0983,
+"lon": 25.3761,
+"namn": "Gjesvær",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04002204|Reinøya: Preparant": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002204|Røros: Tranetur til Sverige": {
+"fylke": "Østfold",
+"kommune": "Halden",
+"lat": 59.1014,
+"lon": 11.265,
+"namn": "Svinesund",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04002204|Stavanger: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04002205|Bergen: Gamlehaugen (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.3419,
+"lon": 5.3363,
+"namn": "Gamlehaugen",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04002205|Levanger: Fotografering": {
+"fylke": "Trøndelag",
+"kommune": "Levanger",
+"lat": 63.7464,
+"lon": 11.2996,
+"namn": "Levanger",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002205|Molde: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04002205|Oppland: 1905-samling": {
+"fylke": "Finnmark",
+"kommune": "Gamvik",
+"lat": 70.7969,
+"lon": 27.9342,
+"namn": "Værnes",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04002205|Sørvær: Finnmarkfiske": {
+"fylke": "Finnmark",
+"kommune": "Hasvik",
+"lat": 70.6323,
+"lon": 21.9856,
+"namn": "Sørvær",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04002304|Bergen: Broderikunst": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002304|Bergen: Rundtur med tyske turister (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002304|Hokksund: Vetter 10 år etter": {
+"fylke": "Buskerud",
+"kommune": "Øvre Eiker",
+"lat": 59.7708,
+"lon": 9.9099,
+"namn": "Hokksund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002304|Oldberg kirke, Romerike: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04002304|Stavanger: Båtjenter": {
+"fylke": "",
+"kommune": "",
+"lat": 59.2,
+"lon": 6.2,
+"namn": "Ryfylke",
+"sikker": false,
+"type": "region"
+},
+"PRHO04002304|Ulefoss: Ny sluse i Telemarkskanalen": {
+"fylke": "Telemark",
+"kommune": "Nome",
+"lat": 59.2824,
+"lon": 9.2655,
+"namn": "Ulefoss",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04002305|Drammen: Tempo-gutta": {
+"fylke": "Buskerud",
+"kommune": "Drammen",
+"lat": 59.7439,
+"lon": 10.2045,
+"namn": "Drammen",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002305|Fitjar: Såpekoker": {
+"fylke": "Vestland",
+"kommune": "Fitjar",
+"lat": 59.9174,
+"lon": 5.3164,
+"namn": "Fitjar",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04002305|Halden: Perlemuslinger": {
+"fylke": "Østfold",
+"kommune": "Halden",
+"lat": 59.1246,
+"lon": 11.3874,
+"namn": "Halden",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002305|Karmøy: Pez": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.2808,
+"lon": 5.3054,
+"namn": "Karmøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04002305|Norheimsund: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Askøy",
+"lat": 60.4092,
+"lon": 5.226,
+"namn": "Askøy",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04002305|Tromsø: Yebo": {
+"fylke": "Troms",
+"kommune": "Tromsø",
+"lat": 69.6713,
+"lon": 19.044,
+"namn": "Lunheim",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04002404|Alta: Dragekurs": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9841,
+"lon": 23.2837,
+"namn": "Komsa",
+"sikker": true,
+"type": "Fjell"
+},
+"PRHO04002404|Bergen: Lilleputtene i Kråkenes Idrettslag (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.3317,
+"lon": 5.3208,
+"namn": "Kråkenes",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04002404|Frønessjøen i Aremark: Fiskelykke": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.3317,
+"lon": 5.3208,
+"namn": "Kråkenes",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04002404|Stokke: Gitarbestemor": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04002404|Svelgen: Kavring fra Svelgen": {
+"fylke": "Vestland",
+"kommune": "Bremanger",
+"lat": 61.7698,
+"lon": 5.2954,
+"namn": "Svelgen",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04002404|Svolvær, Lofoten: Hvor da? - Konkurranse": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 60.0736,
+"lon": 10.6392,
+"namn": "Fyllingen",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04002405|Andøya: Elevkokebok": {
+"fylke": "Nordland",
+"kommune": "Andøy",
+"lat": 69.1329,
+"lon": 15.6742,
+"namn": "Nordmela",
+"sikker": true,
+"type": "Grend"
+},
+"PRHO04002405|Bogen i Bindal: Gammelbutikken": {
+"fylke": "Trøndelag",
+"kommune": "Namsos - Nåavmesjenjaelmie",
+"lat": 64.4656,
+"lon": 11.4978,
+"namn": "Namsos",
+"sikker": false,
+"type": "By"
+},
+"PRHO04002405|Nesodden: Sommerøya": {
+"fylke": "Akershus",
+"kommune": "Nes",
+"lat": 60.0715,
+"lon": 11.3662,
+"namn": "Nordre",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04002405|Oslo: Norsk Telemuseum (Mellomstikk)": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04002504|Angouleme: Jakten på en konjakktønne (Mellomstikk)": {
+"fylke": "Østfold",
+"kommune": "Fredrikstad",
+"lat": 59.2182,
+"lon": 10.9298,
+"namn": "Fredrikstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002504|Bergen: Vasekupp": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002504|Longyearbyen: Huset på Svalbard": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04002504|Skåbu: Hestekar": {
+"fylke": "Innlandet",
+"kommune": "Nord-Fron",
+"lat": 61.5296,
+"lon": 9.4163,
+"namn": "Skåbu",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04002506|Fredrikstad: Ut på tur": {
+"fylke": "Østfold",
+"kommune": "Fredrikstad",
+"lat": 59.2182,
+"lon": 10.9298,
+"namn": "Fredrikstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002506|Jan Mayen: Hvor da? - Konkurranse (svar)": {
+"fylke": "",
+"kommune": "",
+"lat": 71.0,
+"lon": -8.5,
+"namn": "Jan Mayen",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04002506|Steinkjer: Sirkusentusiast": {
+"fylke": "Trøndelag",
+"kommune": "Steinkjer",
+"lat": 64.0148,
+"lon": 11.4954,
+"namn": "Steinkjer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04002506|Vardø: Vardøhus festning": {
+"fylke": "Vestfold",
+"kommune": "Larvik",
+"lat": 58.9983,
+"lon": 10.0356,
+"namn": "Stavern",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003105|Lillehammer: OL-museet (Mellomstikk)": {
+"fylke": "Innlandet",
+"kommune": "Lillehammer",
+"lat": 61.1151,
+"lon": 10.4663,
+"namn": "Lillehammer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003105|Mjøsa: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Hamar",
+"lat": 60.7945,
+"lon": 11.0679,
+"namn": "Hamar",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003105|Oslo: Postbud": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003105|Sardinia, Italia: Gamle ferger": {
+"fylke": "Vestland",
+"kommune": "Stord",
+"lat": 59.7795,
+"lon": 5.5,
+"namn": "Leirvik",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003204|Bergen: Nordnes Sjøbad (Mellomstikk)": {
+"fylke": "Trøndelag",
+"kommune": "Inderøy",
+"lat": 63.8649,
+"lon": 11.2438,
+"namn": "Nordnes",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04003204|Enningdal: Tullingtreff": {
+"fylke": "Østfold",
+"kommune": "Halden",
+"lat": 59.1246,
+"lon": 11.3874,
+"namn": "Halden",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003204|Hardanger / Granvin: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.8,
+"lon": 6.0,
+"namn": "Vestlandet",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003204|Stjørdal: Bloomsday": {
+"fylke": "Trøndelag",
+"kommune": "Stjørdal",
+"lat": 63.4669,
+"lon": 10.9126,
+"namn": "Stjørdal",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003205|Lunner: Kjerring-cross": {
+"fylke": "Akershus",
+"kommune": "Lunner",
+"lat": 60.3067,
+"lon": 10.5839,
+"namn": "Lunner",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003205|Måløy: Camping-dyrlege": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.9353,
+"lon": 5.1137,
+"namn": "Måløy",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003205|Oslo: Grand": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003205|Skien: Olabil": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.3865,
+"lon": 14.636,
+"namn": "Skau",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04003205|Stavanger: Maleren Lars Hertervig (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Ullensvang",
+"lat": 60.0691,
+"lon": 6.5456,
+"namn": "Odda",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003205|Voss: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003305|Bergen: Fotoarkivet i Bergen Museum (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003305|Flåmsbanen: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Voss",
+"lat": 60.6278,
+"lon": 6.4183,
+"namn": "Voss kommune",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003305|Rørvik / Nærøya: Øyværing": {
+"fylke": "Trøndelag",
+"kommune": "Nærøysund",
+"lat": 64.8619,
+"lon": 11.2397,
+"namn": "Rørvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003305|Sauland: Vevtepper": {
+"fylke": "",
+"kommune": "",
+"lat": 59.4,
+"lon": 8.4,
+"namn": "Telemark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003306|Bergen: Huldra Økofrisør": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003306|Førde: Pennesamler": {
+"fylke": "Troms",
+"kommune": "Balsfjord",
+"lat": 69.2773,
+"lon": 19.2696,
+"namn": "Storbakk",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04003306|Norddal: Handtrykk": {
+"fylke": "Møre og Romsdal",
+"kommune": "Fjord",
+"lat": 62.2991,
+"lon": 7.2614,
+"namn": "Norddal",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003306|Oslo: Sykepleier på Diakonhjemmet": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003306|Osterøy: Bunadskjorter produseres i Ghana": {
+"fylke": "Vestland",
+"kommune": "Osterøy",
+"lat": 60.5239,
+"lon": 5.5055,
+"namn": "Osterøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04003404|Finnmark: Iesjohka (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Sunnfjord",
+"lat": 61.4522,
+"lon": 5.8572,
+"namn": "Førde",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003404|Hovin i Tinn: Bunadsko": {
+"fylke": "Telemark",
+"kommune": "Tinn",
+"lat": 59.8524,
+"lon": 9.0286,
+"namn": "Hovin",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04003404|Molde: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Voss",
+"lat": 60.5263,
+"lon": 6.7218,
+"namn": "Granvin herad",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003404|Oslo: Stokkebåt": {
+"fylke": "Akershus",
+"kommune": "Lillestrøm",
+"lat": 59.9862,
+"lon": 11.2415,
+"namn": "Sørumsand",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003404|Sarpsborg: Jazzgutter": {
+"fylke": "Østfold",
+"kommune": "Sarpsborg",
+"lat": 59.2839,
+"lon": 11.1097,
+"namn": "Sarpsborg",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003405|Bergen: Revy- og musikkgruppa Vinskvetten (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.5059,
+"lon": 5.2674,
+"namn": "Salhus",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003405|Borg i Lofoten: Vikingskip": {
+"fylke": "Innlandet",
+"kommune": "Våler",
+"lat": 60.7426,
+"lon": 11.863,
+"namn": "Borg",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04003405|Mongstad: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003406|Greåker: Gammel frisørsalong": {
+"fylke": "Østfold",
+"kommune": "Sarpsborg",
+"lat": 59.266,
+"lon": 11.035,
+"namn": "Greåker",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003406|Kinsarvik: Stålgravør": {
+"fylke": "",
+"kommune": "",
+"lat": 60.35,
+"lon": 6.55,
+"namn": "Hardanger",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003406|Kviteseid: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Vardø",
+"lat": 70.3705,
+"lon": 31.1095,
+"namn": "Vardø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003406|Telemarkskanalen: Avslutning og rotur opp kanalen": {
+"fylke": "Akershus",
+"kommune": "Asker, Frogn",
+"lat": 59.715,
+"lon": 10.5317,
+"namn": "Vestfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04003406|Telemarkskanalen: Vrangfoss sluser, historikk og kaptein Tor Rønningen": {
+"fylke": "",
+"kommune": "",
+"lat": 59.4,
+"lon": 8.4,
+"namn": "Telemark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003505|Rogaland: Bryllup i Røvær": {
+"fylke": "Rogaland",
+"kommune": "Haugesund",
+"lat": 59.4418,
+"lon": 5.0824,
+"namn": "Røvær",
+"sikker": true,
+"type": "Øygruppe i sjø"
+},
+"PRHO04003505|Rogaland: Kjerag": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.2025,
+"lon": 5.2944,
+"namn": "Lysefjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04003506|Flekkefjord: Magnoliamannen": {
+"fylke": "Agder",
+"kommune": "Flekkefjord",
+"lat": 58.4205,
+"lon": 6.663,
+"namn": "Sira",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003506|Hyllestad: Hvor da? - Konkurranse": {
+"fylke": "Telemark",
+"kommune": "Kviteseid",
+"lat": 59.4022,
+"lon": 8.4927,
+"namn": "Kviteseid",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003506|Sylan: Riding i Sylane": {
+"fylke": "Trøndelag",
+"kommune": "Tydal",
+"lat": 63.0575,
+"lon": 11.4839,
+"namn": "Tydalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04003506|Vinstra: Andreas Jordhøy": {
+"fylke": "Innlandet",
+"kommune": "Lillehammer",
+"lat": 61.1151,
+"lon": 10.4663,
+"namn": "Lillehammer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003605|Botnen i Hardanger: Hardingfele": {
+"fylke": "Vestland",
+"kommune": "Fjaler",
+"lat": 61.2477,
+"lon": 5.649,
+"namn": "Botnen",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04003605|Harstad: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Røst",
+"lat": 67.5173,
+"lon": 12.1156,
+"namn": "Røst",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04003605|Mjøsa: Skibladner": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.7957,
+"lon": 10.6915,
+"namn": "Gjøvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003605|Porsgrunn: Liten komiker": {
+"fylke": "Akershus",
+"kommune": "Nes",
+"lat": 60.2724,
+"lon": 11.3266,
+"namn": "Tveten",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04003605|Vartdal: Kongekort-dame": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ørsta",
+"lat": 62.3005,
+"lon": 6.0822,
+"namn": "Vartdal",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04003606|Bergen: Tennis på Paradis Sportssenter, ballføling og triksing": {
+"fylke": "Trøndelag",
+"kommune": "Røros",
+"lat": 62.5743,
+"lon": 11.3834,
+"namn": "Plaassja",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003606|Randesund: Båtbygger": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003606|Tromsø: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Hyllestad",
+"lat": 61.1704,
+"lon": 5.2962,
+"namn": "Hyllestad",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04003704|Bodø: Sykkelaction": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003704|Eikefjord: Tohjulstraktorer": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.5996,
+"lon": 5.0328,
+"namn": "Florø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003704|Hedmark: Eldretrim i Folldal": {
+"fylke": "Innlandet",
+"kommune": "Folldal",
+"lat": 62.1325,
+"lon": 9.9968,
+"namn": "Folldal",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003704|Hjellestad: Wakeboard (Mellomstikk)": {
+"fylke": "Innlandet",
+"kommune": "Folldal",
+"lat": 62.1325,
+"lon": 9.9968,
+"namn": "Folldal",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003704|Kristiansand: Rekepiller": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003704|Mjøsa: Husbåt": {
+"fylke": "Innlandet, Akershus",
+"kommune": "Eidsvoll, Hamar, Lillehammer, Gjøvik, Ringsaker, Stange, Østre Toten",
+"lat": 60.4806,
+"lon": 11.1954,
+"namn": "Mjøsa",
+"sikker": true,
+"type": "Innsjø"
+},
+"PRHO04003704|Vikersund: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Hadsel",
+"lat": 68.36,
+"lon": 14.94,
+"namn": "Trollfjorden",
+"sikker": false,
+"type": "retta"
+},
+"PRHO04003705|Jæren: Hvor da? - Konkurranse": {
+"fylke": "Trøndelag",
+"kommune": "Levanger",
+"lat": 63.7464,
+"lon": 11.2996,
+"namn": "Levanger",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003705|Leksvik: Rolf og Elsa sitt bryllup": {
+"fylke": "Trøndelag",
+"kommune": "Indre Fosen",
+"lat": 63.6727,
+"lon": 10.6232,
+"namn": "Leksvik",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003705|Skiptvet: Hundestjernen": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003705|Tromsø / Mosjøen: Turndamer": {
+"fylke": "Nordland",
+"kommune": "Vefsn",
+"lat": 65.837,
+"lon": 13.1914,
+"namn": "Mosjøen",
+"sikker": true,
+"type": "By"
+},
+"PRHO04003705|Verlegenhuken: Svømmetur Svalbard": {
+"fylke": "Svalbard",
+"kommune": "Svalbard",
+"lat": 77.3063,
+"lon": 15.7981,
+"namn": "Spitsbergen",
+"sikker": true,
+"type": "Øy i sjø"
+},
+"PRHO04003706|Finnøy: Bedehusturisme": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 59.1712,
+"lon": 5.8739,
+"namn": "Finnøy",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003706|Harøy: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003706|Åfjord: Åfjordbåt": {
+"fylke": "",
+"kommune": "",
+"lat": 68.2,
+"lon": 14.2,
+"namn": "Lofoten",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003804|Bergen: Fløen Parsellhage (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.3812,
+"lon": 5.3554,
+"namn": "Fløen",
+"sikker": true,
+"type": "Tettbebyggelse"
+},
+"PRHO04003804|Harstad / Bangsund: Anna Rogde": {
+"fylke": "Trøndelag",
+"kommune": "Namsos - Nåavmesjenjaelmie",
+"lat": 64.3923,
+"lon": 11.3969,
+"namn": "Bangsund",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003804|Namsos: Steinlandet": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04003804|Sju søstre, Geirangerfjorden: Hvor da? - Konkurranse": {
+"fylke": "Buskerud",
+"kommune": "Modum",
+"lat": 59.9684,
+"lon": 9.9911,
+"namn": "Vikersund",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003805|Bergen: Peer Gynt på Den Nationale Scene (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003805|Nittedal: Flaggermus": {
+"fylke": "Innlandet",
+"kommune": "Ringebu",
+"lat": 61.5296,
+"lon": 10.1389,
+"namn": "Ringebu",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003805|Norgeskonkurransen": {
+"fylke": "Agder",
+"kommune": "Iveland",
+"lat": 58.4573,
+"lon": 7.9183,
+"namn": "Iveland",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04003805|Steinkjer: Hattedamen": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.4,
+"namn": "Trøndelag",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003805|Årdal: Sanitas": {
+"fylke": "Rogaland",
+"kommune": "Hjelmeland",
+"lat": 59.1528,
+"lon": 6.1611,
+"namn": "Årdal",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003806|Fredrikstad: Bakstearven": {
+"fylke": "Østfold",
+"kommune": "Indre Østfold",
+"lat": 59.6171,
+"lon": 11.0856,
+"namn": "Spydeberg",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003806|Hjartåbygda: Bunadsdame": {
+"fylke": "Møre og Romsdal",
+"kommune": "Volda",
+"lat": 62.1005,
+"lon": 6.1688,
+"namn": "Hjartåbygda",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04003806|Husøy: Husøy-hagen": {
+"fylke": "Troms",
+"kommune": "Senja",
+"lat": 69.5441,
+"lon": 17.6637,
+"namn": "Husøy",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003806|Loppa: Hvor da? - Konkurranse": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.7817,
+"lon": 6.4688,
+"namn": "Sandøy",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003806|Stavanger: Munking": {
+"fylke": "",
+"kommune": "",
+"lat": 59.2,
+"lon": 6.2,
+"namn": "Ryfylke",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003806|Voss: Engjaland Gard, matpause": {
+"fylke": "Vestland",
+"kommune": "Voss",
+"lat": 60.6278,
+"lon": 6.4183,
+"namn": "Voss kommune",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003806|Voss: Engjaland Gard, velkommen til Voss Fjellhest": {
+"fylke": "Vestland",
+"kommune": "Voss",
+"lat": 60.7992,
+"lon": 6.4542,
+"namn": "Engjaland",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04003806|Værnes: HV-hekling": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003904|Driva: CP-rafting": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.4,
+"namn": "Trøndelag",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003904|Morgedal: Hvor da? - Konkurranse": {
+"fylke": "Møre og Romsdal",
+"kommune": "Stranda",
+"lat": 62.1019,
+"lon": 7.2072,
+"namn": "Geiranger",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04003904|Storfjorden: Ytste Skotet (Mellomstikk)": {
+"fylke": "Møre og Romsdal, Trøndelag",
+"kommune": "Sunndal, Oppdal",
+"lat": 62.5796,
+"lon": 9.2223,
+"namn": "Driva",
+"sikker": false,
+"type": "Elv"
+},
+"PRHO04003904|Valle i Setesdal: Amerika-bilder": {
+"fylke": "Agder",
+"kommune": "Valle",
+"lat": 59.2126,
+"lon": 7.5356,
+"namn": "Valle",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04003904|Vang i Valdres: Sommerhotellet": {
+"fylke": "Innlandet",
+"kommune": "Vang",
+"lat": 61.1256,
+"lon": 8.5717,
+"namn": "Vang",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04003905|Audnedal: Spilling Rivefabrikk": {
+"fylke": "Agder",
+"kommune": "Lyngdal",
+"lat": 58.2838,
+"lon": 7.3548,
+"namn": "Audnedal",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04003905|Finnmark: ATV på Finnmarksvidda (Mellomstikk)": {
+"fylke": "Finnmark",
+"kommune": "Guovdageaidnu - Kautokeino",
+"lat": 69.0124,
+"lon": 23.041,
+"namn": "Guovdageaidnu",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003905|Hov i Land: Kulturdag Randsfjorden": {
+"fylke": "Vestland",
+"kommune": "Bjørnafjorden",
+"lat": 60.2643,
+"lon": 5.4818,
+"namn": "Hakadalen",
+"sikker": true,
+"type": "Dal"
+},
+"PRHO04003905|Kongsberg: Speedway": {
+"fylke": "Buskerud",
+"kommune": "Kongsberg",
+"lat": 59.6635,
+"lon": 9.6474,
+"namn": "Kongsberg",
+"sikker": false,
+"type": "By"
+},
+"PRHO04003905|Norgeskonkurransen": {
+"fylke": "Agder",
+"kommune": "Iveland",
+"lat": 58.4573,
+"lon": 7.9183,
+"namn": "Iveland",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04003905|Tvedestrand: Sjørøvere": {
+"fylke": "Agder",
+"kommune": "Tvedestrand",
+"lat": 58.5997,
+"lon": 8.9549,
+"namn": "Furøya",
+"sikker": false,
+"type": "Øy i sjø"
+},
+"PRHO04003906|Kristiansund: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Loppa",
+"lat": 70.2395,
+"lon": 22.3514,
+"namn": "Loppa",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04003906|Kvamsøy i Hardanger: Værstasjonen og gårdsbruket": {
+"fylke": "Vestland",
+"kommune": "Kvam",
+"lat": 60.3867,
+"lon": 6.2007,
+"namn": "Øystese",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04003906|Kvamsøy i Hardanger: Værstasjonen, avslutning": {
+"fylke": "Vestland",
+"kommune": "Kvam",
+"lat": 60.3655,
+"lon": 6.2776,
+"namn": "Kvamsøy",
+"sikker": false,
+"type": "Øy i sjø"
+},
+"PRHO04003906|Kvamsøy i Hardanger: Værstasjonen, nedbørsmåleren": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04003906|Kvamsøy i Hardanger: Værstasjonen, velkommen": {
+"fylke": "Vestland",
+"kommune": "Kvam",
+"lat": 60.3655,
+"lon": 6.2776,
+"namn": "Kvamsøy",
+"sikker": false,
+"type": "Øy i sjø"
+},
+"PRHO04003906|Lier: Blind gourmet": {
+"fylke": "",
+"kommune": "",
+"lat": 60.2,
+"lon": 9.4,
+"namn": "Buskerud",
+"sikker": false,
+"type": "region"
+},
+"PRHO04003906|Mo i Rana: Barnehage": {
+"fylke": "Nordland",
+"kommune": "Rana",
+"lat": 66.3112,
+"lon": 14.14,
+"namn": "Rana",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04003906|Olden: Mr Everything": {
+"fylke": "Vestland",
+"kommune": "Stryn",
+"lat": 61.8328,
+"lon": 6.808,
+"namn": "Olden",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004004|Bodø: Tvilling-trilling-barnehage": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004004|Trondheim: Snegledamer": {
+"fylke": "Trøndelag",
+"kommune": "Trondheim",
+"lat": 63.3987,
+"lon": 10.4091,
+"namn": "Nidarvoll",
+"sikker": true,
+"type": "Bydel"
+},
+"PRHO04004005|Bergen: Norgeskonkurransen": {
+"fylke": "Agder",
+"kommune": "Iveland",
+"lat": 58.4573,
+"lon": 7.9183,
+"namn": "Iveland",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04004005|Kristiansand: Hip Hop": {
+"fylke": "Innlandet",
+"kommune": "Åmot",
+"lat": 61.2966,
+"lon": 11.8302,
+"namn": "Ena",
+"sikker": false,
+"type": "Elv"
+},
+"PRHO04004005|Levanger: Radiodame": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.4,
+"namn": "Trøndelag",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004005|Sandefjord / Orknøyene / Dublin: Gaia 2005": {
+"fylke": "",
+"kommune": "",
+"lat": 59.0,
+"lon": 3.0,
+"namn": "Nordsjøen",
+"sikker": true,
+"type": "retta"
+},
+"PRHO04004006|Folk - Norge rundt-adressen": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004006|Folk 10 - over til noe helt annet": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.1907,
+"lon": 12.477,
+"namn": "Aker",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004006|Folk 3 - intro": {
+"fylke": "Troms",
+"kommune": "Harstad - Hárstták",
+"lat": 68.8011,
+"lon": 16.5441,
+"namn": "Harstad",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004006|Folk 9 - frieri på direkten": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004006|Gjensyn med - eneboere (Eneboer på kysten av Nordmøre, Eneboer i Ulladalen)": {
+"fylke": "Rogaland",
+"kommune": "Suldal",
+"lat": 59.4857,
+"lon": 6.2522,
+"namn": "Suldal kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004006|Gjensyn med - kjærlighet på finsk": {
+"fylke": "",
+"kommune": "",
+"lat": 70.0,
+"lon": 25.0,
+"namn": "Finnmark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004006|Gjensyn med - samlere (Enestående ABC-boksamling, Samling av uniformer, Jukebokser, Lightersamler, Kinderegg-figurer)": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004006|Gjensyn med - treskjærere (Treskjærer på 83 år, Møte med treskjærer)": {
+"fylke": "Rogaland",
+"kommune": "Hjelmeland",
+"lat": 59.2367,
+"lon": 6.1791,
+"namn": "Hjelmeland",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004006|Gjensyn med - voksne barn (Luciadamer, Gammel dame på rattkjelke, Latteryoga, Skitrehopp, Brølekoret)": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.8877,
+"lon": 10.8211,
+"namn": "Abildsø",
+"sikker": true,
+"type": "Gard"
+},
+"PRHO04004006|Hos John Skien - programlederveteran, reporter og samler": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004006|Hva skjedde - gjensyn med drilljenter i Molde": {
+"fylke": "Møre og Romsdal",
+"kommune": "Molde",
+"lat": 62.7375,
+"lon": 7.1591,
+"namn": "Molde",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004006|Hva skjedde - gjensyn med tryllejenta": {
+"fylke": "Møre og Romsdal",
+"kommune": "Molde",
+"lat": 62.7375,
+"lon": 7.1591,
+"namn": "Molde",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004006|Hva skjedde - historien om naturistene i Velfjorden": {
+"fylke": "Nordland",
+"kommune": "Brønnøy",
+"lat": 65.2879,
+"lon": 12.5967,
+"namn": "Vassbygda",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004006|Populær kabelstrekksanger": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004006|Programledere - i bevegelse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.35,
+"lon": 6.55,
+"namn": "Hardanger",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004104|Fylkesmesterskap i bruk av gjeterhund": {
+"fylke": "Vestland",
+"kommune": "Kvinnherad",
+"lat": 59.9859,
+"lon": 6.0116,
+"namn": "Rosendal",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04004104|Notøy": {
+"fylke": "Vestland",
+"kommune": "Solund",
+"lat": 61.0739,
+"lon": 4.8388,
+"namn": "Solund kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004104|Radiosamler og reparatør": {
+"fylke": "Vestland",
+"kommune": "Kvam",
+"lat": 60.3709,
+"lon": 6.1456,
+"namn": "Norheimsund",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04004104|Tresteg-Jakob": {
+"fylke": "Møre og Romsdal",
+"kommune": "Vestnes",
+"lat": 62.5249,
+"lon": 7.1258,
+"namn": "Tresfjorden",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004105|Breim: Rideturisme": {
+"fylke": "Vestland",
+"kommune": "Gloppen",
+"lat": 61.6944,
+"lon": 6.6255,
+"namn": "Myklebustdalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04004105|Kongsberg: Gloger-orgelet (Mellomstikk)": {
+"fylke": "Buskerud",
+"kommune": "Kongsberg",
+"lat": 59.6635,
+"lon": 9.6474,
+"namn": "Kongsberg",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004105|Namdalseid: Åsnes Glassverk": {
+"fylke": "Trøndelag",
+"kommune": "Namsos - Nåavmesjenjaelmie",
+"lat": 64.2219,
+"lon": 11.2232,
+"namn": "Namdalseid",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04004105|Norgeskonkurransen": {
+"fylke": "",
+"kommune": "",
+"lat": 70.0,
+"lon": 25.0,
+"namn": "Finnmark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004106|Bergen: Oppfølger frieri - fikk han ja?": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004106|Byluft: Helmer Losoa og Sjøsamisk museum": {
+"fylke": "Finnmark",
+"kommune": "Unjárga - Nesseby",
+"lat": 70.0513,
+"lon": 29.0542,
+"namn": "Builuovta",
+"sikker": true,
+"type": "Grend"
+},
+"PRHO04004106|Kinn i Flora: Hvor da? - Konkurranse": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004106|Lillehavn: Hummerdame - hummer og fleskepannekaker": {
+"fylke": "Agder",
+"kommune": "Lindesnes",
+"lat": 58.0264,
+"lon": 7.4501,
+"namn": "Lindesnes",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004106|Oslo: Arkitektonisk byvandring, 1600-talls arkitektur": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004106|Oslo: Arkitektonisk byvandring, Berlin-inspirert stil og funksjonalisme": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.9355,
+"lon": 10.7672,
+"namn": "Torshov",
+"sikker": false,
+"type": "Tettbebyggelse"
+},
+"PRHO04004106|Oslo: Arkitektonisk byvandring, Karl Johans gate, sirkelformet pissoir og Ilatrappen": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004106|Oslo: Arkitektonisk byvandring, Nydalen stasjon og det moderne Oslo": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.9239,
+"lon": 10.7536,
+"namn": "Akerselva",
+"sikker": true,
+"type": "Elv"
+},
+"PRHO04004106|Oslo: Arkitektonisk byvandring, frasade fra slutten av 1800-tallet": {
+"fylke": "Nordland",
+"kommune": "Fauske - Fuossko",
+"lat": 67.2595,
+"lon": 15.3933,
+"namn": "Fauske",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004205|Norgeskonkurransen": {
+"fylke": "Vestland",
+"kommune": "Askøy",
+"lat": 60.4092,
+"lon": 5.226,
+"namn": "Askøy",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04004205|Polmakelva: Bjørnesafari": {
+"fylke": "Finnmark",
+"kommune": "Kárášjohka - Karasjok, Deatnu - Tana",
+"lat": 70.5057,
+"lon": 28.3828,
+"namn": "Deatnu",
+"sikker": true,
+"type": "Elv"
+},
+"PRHO04004205|Skien: Miniklubb": {
+"fylke": "Telemark",
+"kommune": "Skien",
+"lat": 59.2096,
+"lon": 9.609,
+"namn": "Skien",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004206|Bergen: Kurs i akvarellmaling på AOF, skrapeteknikk": {
+"fylke": "Nordland",
+"kommune": "Lurøy",
+"lat": 66.3929,
+"lon": 12.8292,
+"namn": "Lurøy",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004206|Bergen: Kurs i akvarellmaling på AOF, velkommen": {
+"fylke": "Nordland",
+"kommune": "Hábmer - Hamarøy",
+"lat": 68.0838,
+"lon": 15.6167,
+"namn": "Hábmer",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004206|Bryne: Forretningskvinne Maria Schei": {
+"fylke": "Rogaland",
+"kommune": "Time",
+"lat": 58.7354,
+"lon": 5.6477,
+"namn": "Bryne",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004206|Finse: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.5999,
+"lon": 5.0315,
+"namn": "Flora",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004206|Hamarøy: Hamsunbarn": {
+"fylke": "Nordland",
+"kommune": "Hábmer - Hamarøy",
+"lat": 68.0838,
+"lon": 15.6167,
+"namn": "Hábmer",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004206|Lurøy: Lurvados": {
+"fylke": "Nordland",
+"kommune": "Lurøy",
+"lat": 66.4187,
+"lon": 12.8789,
+"namn": "Lurøya",
+"sikker": true,
+"type": "Øy i sjø"
+},
+"PRHO04004206|Oslo: Lompas gravøl": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004304|Kjørsvika: Klatrehund": {
+"fylke": "Møre og Romsdal",
+"kommune": "Hustadvika",
+"lat": 62.8537,
+"lon": 7.1538,
+"namn": "Fræna",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004304|Ålesund: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Sogndal",
+"lat": 61.2315,
+"lon": 7.103,
+"namn": "Sogndal",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004305|Fredrikstad: Hundedressurdans": {
+"fylke": "",
+"kommune": "",
+"lat": 59.4,
+"lon": 11.3,
+"namn": "Østfold",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004305|Gjøvik: Nerstugugjengen": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.7989,
+"lon": 10.6219,
+"namn": "Øverbymarka",
+"sikker": true,
+"type": "Skog"
+},
+"PRHO04004305|Lebesby: Bekkarfjord": {
+"fylke": "Finnmark",
+"kommune": "Lebesby",
+"lat": 70.5894,
+"lon": 27.279,
+"namn": "Bekkarfjord",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004305|Norgeskonkurransen": {
+"fylke": "Agder",
+"kommune": "Iveland",
+"lat": 58.4573,
+"lon": 7.9183,
+"namn": "Iveland",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004305|Telavåg: Nordsjøfartmuseet": {
+"fylke": "Vestland",
+"kommune": "Øygarden",
+"lat": 60.2629,
+"lon": 4.9864,
+"namn": "Telavåg",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004305|Trondheim: Parkour": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004305|Tynset: Sopp": {
+"fylke": "Innlandet",
+"kommune": "Tynset",
+"lat": 62.2752,
+"lon": 10.7855,
+"namn": "Tynset",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004306|Arendal: Bestyrerinnen og torskeaften": {
+"fylke": "Agder",
+"kommune": "Arendal",
+"lat": 58.4612,
+"lon": 8.7669,
+"namn": "Arendal",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004306|Flemma: Sveitserhus": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004306|Tjøme: Kattepsykolog": {
+"fylke": "Vestfold",
+"kommune": "Færder",
+"lat": 59.1109,
+"lon": 10.3933,
+"namn": "Tjøme",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004306|Tromsø: Bilen Haralds siste reise": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004306|Vesterålen: Litløy fyr i Bø, beboer Ellen Marie Hansteensen": {
+"fylke": "",
+"kommune": "",
+"lat": 68.7,
+"lon": 15.0,
+"namn": "Vesterålen",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004306|Vesterålen: Litløy fyr i Bø, tidligere beboer Walter Holst og framtidsplaner": {
+"fylke": "",
+"kommune": "",
+"lat": 68.7,
+"lon": 15.0,
+"namn": "Vesterålen",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004306|Vesterålen: Litløy fyr i Bø, velkommen": {
+"fylke": "Vestfold",
+"kommune": "Færder",
+"lat": 59.1109,
+"lon": 10.3933,
+"namn": "Tjøme",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004405|Kristiansund: Trykkerimuseum": {
+"fylke": "Møre og Romsdal",
+"kommune": "Kristiansund",
+"lat": 63.1105,
+"lon": 7.7279,
+"namn": "Kristiansund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004405|Norgeskonkurransen": {
+"fylke": "Vestland",
+"kommune": "Ullensvang",
+"lat": 60.375,
+"lon": 6.7207,
+"namn": "Ullensvang herad",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004405|Randsfjorden: Randsfjordferga": {
+"fylke": "Innlandet, Akershus",
+"kommune": "Eidsvoll, Hamar, Lillehammer, Gjøvik, Ringsaker, Stange, Østre Toten",
+"lat": 60.4806,
+"lon": 11.1954,
+"namn": "Mjøsa",
+"sikker": false,
+"type": "Innsjø"
+},
+"PRHO04004405|Svalbard: Forskningsparken (UNIS)": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04004406|Fredrikstad: Fyrlykt": {
+"fylke": "Østfold",
+"kommune": "Fredrikstad",
+"lat": 59.2182,
+"lon": 10.9298,
+"namn": "Fredrikstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004406|Grimstad: Unik vinkjeller": {
+"fylke": "Agder",
+"kommune": "Grimstad",
+"lat": 58.3405,
+"lon": 8.5934,
+"namn": "Grimstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004406|Hammerfest: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Åmot",
+"lat": 61.1322,
+"lon": 11.3716,
+"namn": "Rena",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04004406|Jæren / Svalbard: Surfing": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004406|Kariel: Karielgutter - gutter med anleggsdrømmer": {
+"fylke": "Finnmark",
+"kommune": "Vadsø",
+"lat": 70.1007,
+"lon": 29.3802,
+"namn": "Kariel",
+"sikker": true,
+"type": "Grend"
+},
+"PRHO04004504|Bergen: Turistvertinna i Fana": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.2634,
+"lon": 5.3459,
+"namn": "Fana",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04004504|Hegra: Skogsmaskinene i Sevilla": {
+"fylke": "Trøndelag",
+"kommune": "Midtre Gauldal",
+"lat": 62.9878,
+"lon": 10.6733,
+"namn": "Sevilla",
+"sikker": true,
+"type": "Elv"
+},
+"PRHO04004504|Kristiansand: Dyreparken (Mellomstikk)": {
+"fylke": "Telemark",
+"kommune": "Kviteseid",
+"lat": 59.3101,
+"lon": 8.4879,
+"namn": "Madagaskar",
+"sikker": false,
+"type": "Øy"
+},
+"PRHO04004504|Trondheim: Klatremus": {
+"fylke": "Innlandet",
+"kommune": "Sel",
+"lat": 61.739,
+"lon": 9.1571,
+"namn": "Jotun",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004505|Melhus: Kirgisisk hund": {
+"fylke": "Trøndelag",
+"kommune": "Melhus",
+"lat": 63.287,
+"lon": 10.2754,
+"namn": "Melhus",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04004505|Norgeskonkurransen": {
+"fylke": "Agder",
+"kommune": "Iveland",
+"lat": 58.4573,
+"lon": 7.9183,
+"namn": "Iveland",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04004505|Troms / Alta: Symann": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004505|Vats: Boksmia på låven": {
+"fylke": "Buskerud",
+"kommune": "Ål",
+"lat": 60.6889,
+"lon": 8.3593,
+"namn": "Vats",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004506|Moss: Bokseskole": {
+"fylke": "Østfold",
+"kommune": "Moss",
+"lat": 59.434,
+"lon": 10.6577,
+"namn": "Moss",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004506|Oslo: Eldrebowling på Veitvet": {
+"fylke": "Oslo",
+"kommune": "Oslo",
+"lat": 59.9441,
+"lon": 10.8469,
+"namn": "Veitvet",
+"sikker": false,
+"type": "Tettbebyggelse"
+},
+"PRHO04004506|Senja: Senjahopen og Fiskeriservice Senja as": {
+"fylke": "Troms",
+"kommune": "Senja",
+"lat": 69.4969,
+"lon": 17.4898,
+"namn": "Senjahopen",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04004506|Sylvarnes: Trekkspillkonsert": {
+"fylke": "Innlandet",
+"kommune": "Sel",
+"lat": 61.7108,
+"lon": 9.423,
+"namn": "Faukstad",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004506|Trøgstad: Hundefreestyle": {
+"fylke": "Østfold",
+"kommune": "Indre Østfold",
+"lat": 59.6414,
+"lon": 11.3153,
+"namn": "Trøgstad",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004506|Tvedestrand: Hvor da? - Konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Hammerfest",
+"lat": 70.6634,
+"lon": 23.6821,
+"namn": "Hammerfest",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004604|Andøya: Bleiklys": {
+"fylke": "Nordland",
+"kommune": "Andøy",
+"lat": 69.2726,
+"lon": 15.9554,
+"namn": "Bleik",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04004604|Drammen: Frøya": {
+"fylke": "",
+"kommune": "",
+"lat": 63.72,
+"lon": 8.75,
+"namn": "Frøya",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004604|Estland: Barnehjem": {
+"fylke": "Trøndelag",
+"kommune": "Melhus",
+"lat": 63.287,
+"lon": 10.2754,
+"namn": "Melhus",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04004604|Måbødalen: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 58.75,
+"lon": 5.65,
+"namn": "Jæren",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004605|Bø i Vesterålen: Vinnerne av Norgeskonkurransen (Mellomstikk)": {
+"fylke": "Rogaland",
+"kommune": "Karmøy",
+"lat": 59.3058,
+"lon": 5.3408,
+"namn": "Fosen",
+"sikker": false,
+"type": "Øy i sjø"
+},
+"PRHO04004605|Eidskog: Gubbetreff": {
+"fylke": "Innlandet",
+"kommune": "Eidskog",
+"lat": 59.9856,
+"lon": 12.125,
+"namn": "Eidskog",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004605|Florø: Utstopping av hjort": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.5996,
+"lon": 5.0328,
+"namn": "Florø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004605|Sogn og Fjordane: Økologisk is": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004605|Åmøy: Vestre Åmøy depot": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 59.0404,
+"lon": 5.7339,
+"namn": "Åmøy",
+"sikker": true,
+"type": "Øy i sjø"
+},
+"PRHO04004606|Bergen: Bergen Fengsel, avslutning": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004606|Bergen: Bergen Fengsel, velkommen": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004606|Narvik: Hvor da? - konkurranse": {
+"fylke": "Agder",
+"kommune": "Tvedestrand",
+"lat": 58.6227,
+"lon": 8.9311,
+"namn": "Tvedestrand",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004606|Oslo: Klokkespill fra Oslo Rådhus": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004606|Ringsaker: Nauthårsgarn": {
+"fylke": "Innlandet",
+"kommune": "Gausdal",
+"lat": 61.2216,
+"lon": 10.2517,
+"namn": "Tokstad",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004606|Stjørdal: Tømmerfløting": {
+"fylke": "Telemark",
+"kommune": "Tokke",
+"lat": 59.5856,
+"lon": 7.8125,
+"namn": "Rauå",
+"sikker": false,
+"type": "Elv"
+},
+"PRHO04004704|Bergen: Akvariet (Mellomstikk)": {
+"fylke": "Rogaland",
+"kommune": "Sandnes",
+"lat": 58.8509,
+"lon": 5.7408,
+"namn": "Sandnes",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004704|Bodø: Lysfestival": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004704|Halden: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004704|Jølster: Ung countrymusiker": {
+"fylke": "Vestland",
+"kommune": "Gloppen",
+"lat": 61.7344,
+"lon": 6.4336,
+"namn": "Breim",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004704|Sandnes: Lurkurs": {
+"fylke": "Rogaland",
+"kommune": "Sandnes",
+"lat": 58.8509,
+"lon": 5.7408,
+"namn": "Sandnes",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004704|Øystese: Stokkebåt": {
+"fylke": "Vestland",
+"kommune": "Kvam",
+"lat": 60.3867,
+"lon": 6.2007,
+"namn": "Øystese",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04004705|Hillesvåg: Garnfabrikken Hillesvåg (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 59.1,
+"lon": 7.5,
+"namn": "Setesdal",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004705|Hyllestad: Bryllup": {
+"fylke": "Vestfold",
+"kommune": "Larvik",
+"lat": 59.0177,
+"lon": 10.1486,
+"namn": "Eikelund",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004705|Setesdal: Gamle brødformer": {
+"fylke": "Agder",
+"kommune": "Valle",
+"lat": 59.2126,
+"lon": 7.5356,
+"namn": "Valle",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004705|Tolga: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 61.6,
+"lon": 11.2,
+"namn": "Østerdalen",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004706|Bergen: Turmat, avslutning": {
+"fylke": "Finnmark",
+"kommune": "Porsanger - Porsáŋgu - Porsanki",
+"lat": 70.0522,
+"lon": 24.9559,
+"namn": "Porsanger",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04004706|Bærum: Rullator": {
+"fylke": "Akershus",
+"kommune": "Bærum",
+"lat": 59.9168,
+"lon": 10.5874,
+"namn": "Bekkestua",
+"sikker": false,
+"type": "Tettbebyggelse"
+},
+"PRHO04004706|Leirpollen: Pyntehuset": {
+"fylke": "Finnmark",
+"kommune": "Deatnu - Tana",
+"lat": 70.4707,
+"lon": 28.4709,
+"namn": "Juovlavuotna",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04004706|Sarpsborg: Trebeint jakthund": {
+"fylke": "",
+"kommune": "",
+"lat": 59.4,
+"lon": 11.3,
+"namn": "Østfold",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004706|Stad: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Narvik",
+"lat": 68.4383,
+"lon": 17.4278,
+"namn": "Narvik",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004706|Stavanger: Landslagslegende": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004706|Trondheim: Norsk rettsmuseum": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004804|Ballangen: Lensmannsektepar": {
+"fylke": "Nordland",
+"kommune": "Narvik",
+"lat": 68.3429,
+"lon": 16.8314,
+"namn": "Ballangen",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04004804|Bergen: Pipemaker": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004804|Namdalskysten: Rekefiske (Mellomstikk)": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004804|Os i Østerdalen: Snekkerverksted": {
+"fylke": "Innlandet",
+"kommune": "Os",
+"lat": 62.2599,
+"lon": 11.7588,
+"namn": "Tufsingdalen",
+"sikker": false,
+"type": "Dal"
+},
+"PRHO04004804|Sunndal / Sunndalsøra: Hvor da? - Konkurranse": {
+"fylke": "Østfold",
+"kommune": "Halden",
+"lat": 59.1246,
+"lon": 11.3874,
+"namn": "Halden",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004804|Ålesund: Jervell-huset": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004805|Balestrand: Hvor da? - Konkurranse": {
+"fylke": "Vestland",
+"kommune": "Gulen, Hyllestad, Høyanger, Vik, Sogndal, Lærdal",
+"lat": 61.0839,
+"lon": 5.2972,
+"namn": "Sognefjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04004805|Gjøvik: Funny Walks": {
+"fylke": "Innlandet",
+"kommune": "Gjøvik",
+"lat": 60.7957,
+"lon": 10.6915,
+"namn": "Gjøvik",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004805|Hemsedal: Harahorn": {
+"fylke": "Buskerud",
+"kommune": "Hemsedal",
+"lat": 60.9395,
+"lon": 8.4943,
+"namn": "Harahorn",
+"sikker": true,
+"type": "Fjell"
+},
+"PRHO04004805|Leikanger: Hjemmevinprodusent": {
+"fylke": "Vestland",
+"kommune": "Sogndal",
+"lat": 61.1856,
+"lon": 6.822,
+"namn": "Leikanger",
+"sikker": true,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004805|Osterøy: Bokbussen (Mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Osterøy",
+"lat": 60.5239,
+"lon": 5.5055,
+"namn": "Osterøy kommune",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004805|Tromsø: Julesang": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.956,
+"namn": "Tromsø",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004806|Bergen: Klesdesigner Siri Gjendem, omsydd genser": {
+"fylke": "",
+"kommune": "",
+"lat": 69.65,
+"lon": 18.95,
+"namn": "Troms",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004806|Eidskog: Rønning Treski": {
+"fylke": "Innlandet",
+"kommune": "Trysil",
+"lat": 61.1311,
+"lon": 12.0961,
+"namn": "Rønning",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004806|Kristiansand: Wenches kjolesalong": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004806|Salangen: Fakkelmarsj": {
+"fylke": "Troms",
+"kommune": "Salangen",
+"lat": 68.8767,
+"lon": 17.8337,
+"namn": "Salangen",
+"sikker": false,
+"type": "Kommune"
+},
+"PRHO04004806|Skien: Gamle bilder fra Borgestad": {
+"fylke": "Telemark",
+"kommune": "Skien",
+"lat": 59.1663,
+"lon": 9.6501,
+"namn": "Borgestad",
+"sikker": true,
+"type": "Tettbebyggelse"
+},
+"PRHO04004904|Bergen: Måker og måkebyen": {
+"fylke": "Trøndelag",
+"kommune": "Levanger",
+"lat": 63.5941,
+"lon": 10.9487,
+"namn": "Finnmarka",
+"sikker": false,
+"type": "Skog"
+},
+"PRHO04004904|Hovin: Basmotun": {
+"fylke": "Telemark",
+"kommune": "Tinn",
+"lat": 59.8524,
+"lon": 9.0286,
+"namn": "Hovin",
+"sikker": false,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004904|Kvalfjord: Seiling i Hellas": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04004904|Stord: Granbarjulegate": {
+"fylke": "Vestland",
+"kommune": "Stord",
+"lat": 59.7808,
+"lon": 5.4997,
+"namn": "Stord",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004904|Vik: Nissemaler": {
+"fylke": "Vestland",
+"kommune": "Gulen, Hyllestad, Høyanger, Vik, Sogndal, Lærdal",
+"lat": 61.0839,
+"lon": 5.2972,
+"namn": "Sognefjorden",
+"sikker": true,
+"type": "Fjord"
+},
+"PRHO04004904|Våler: 50-tallsbutikk": {
+"fylke": "",
+"kommune": "",
+"lat": 61.4,
+"lon": 11.4,
+"namn": "Hedmark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004905|Barentshavet: KV-dame": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004905|Fredrikstad: SFO Borge": {
+"fylke": "Buskerud",
+"kommune": "Øvre Eiker",
+"lat": 59.8613,
+"lon": 9.8402,
+"namn": "Borge",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004905|Glomfjord: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Meløy",
+"lat": 66.7073,
+"lon": 13.7205,
+"namn": "Engøyra",
+"sikker": false,
+"type": "Bruk"
+},
+"PRHO04004905|Porsgrunn: Elvebadere": {
+"fylke": "Telemark",
+"kommune": "Porsgrunn",
+"lat": 59.1317,
+"lon": 9.6466,
+"namn": "Porsgrunn",
+"sikker": true,
+"type": "By"
+},
+"PRHO04004905|Ringsaker: Prøysenmuseet (mellomstikk)": {
+"fylke": "Innlandet",
+"kommune": "Ringsaker",
+"lat": 60.8822,
+"lon": 10.9503,
+"namn": "Ringsaker",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04004905|Ålen: Bygdeoriginaler": {
+"fylke": "Trøndelag",
+"kommune": "Holtålen",
+"lat": 62.8419,
+"lon": 11.3013,
+"namn": "Ålen",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04004906|Eid: Julehagen": {
+"fylke": "",
+"kommune": "",
+"lat": 61.5,
+"lon": 6.5,
+"namn": "Sogn og Fjordane",
+"sikker": false,
+"type": "region"
+},
+"PRHO04004906|Flekkefjord: Gymdame på Sørlandet": {
+"fylke": "Innlandet",
+"kommune": "Grue",
+"lat": 60.4623,
+"lon": 12.2434,
+"namn": "Bekkemellem",
+"sikker": false,
+"type": "Skog"
+},
+"PRHO04004906|Geilo: Hvor da? - konkurranse": {
+"fylke": "Nordland",
+"kommune": "Vefsn",
+"lat": 65.837,
+"lon": 13.1914,
+"namn": "Mosjøen",
+"sikker": false,
+"type": "By"
+},
+"PRHO04004906|Solund: Siste båttur for Oddgeir Eide": {
+"fylke": "Vestland",
+"kommune": "Hyllestad",
+"lat": 61.1482,
+"lon": 5.2847,
+"namn": "Kolgrov",
+"sikker": true,
+"type": "Gard"
+},
+"PRHO04004906|Tysfjord: Spekkhoggersafari i Vestfjorden": {
+"fylke": "Nordland",
+"kommune": "Narvik",
+"lat": 68.0977,
+"lon": 16.3759,
+"namn": "Divtasvuona suohkan",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04004906|Tysfjord: Spekkhoggersafari i Vestfjorden, velkommen": {
+"fylke": "Akershus",
+"kommune": "Asker, Frogn",
+"lat": 59.715,
+"lon": 10.5317,
+"namn": "Vestfjorden",
+"sikker": false,
+"type": "Fjord"
+},
+"PRHO04005004|Kristiansand: Julekake": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005004|Oppdal: Broderimann": {
+"fylke": "Trøndelag",
+"kommune": "Oppdal",
+"lat": 62.5943,
+"lon": 9.6912,
+"namn": "Oppdal",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04005004|Trondheim: D.D.E forbereder juleshow, rigging av scenen": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005004|Tynset: Julenissen på Savalen": {
+"fylke": "Innlandet",
+"kommune": "Tynset",
+"lat": 62.2595,
+"lon": 10.6693,
+"namn": "Fåset",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04005004|Ørje: 101-åring baker til bygdas julemesse": {
+"fylke": "Østfold",
+"kommune": "Marker",
+"lat": 59.4795,
+"lon": 11.6592,
+"namn": "Marker",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04005005|Bergen: Stend jordbruksskule (mellomstikk)": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.2728,
+"lon": 5.3308,
+"namn": "Stend",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04005005|Bodø: Vangsgutane": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.2827,
+"lon": 14.3751,
+"namn": "Bodø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005005|Oslo: Ibsensk jul": {
+"fylke": "Møre og Romsdal",
+"kommune": "Rauma",
+"lat": 62.528,
+"lon": 7.7423,
+"namn": "Nora",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04005005|Oslo: Langtrampen": {
+"fylke": "Trøndelag",
+"kommune": "Trondheim",
+"lat": 63.4538,
+"lon": 10.4453,
+"namn": "Østmarka",
+"sikker": false,
+"type": "Tettbebyggelse"
+},
+"PRHO04005005|Stange: Barn besøker gamlehjem": {
+"fylke": "Innlandet",
+"kommune": "Stange",
+"lat": 60.7006,
+"lon": 11.3265,
+"namn": "Vallset",
+"sikker": true,
+"type": "Bygdelag (bygd)"
+},
+"PRHO04005005|Steinkjer: Hvor da? - Konkurranse": {
+"fylke": "Nordland",
+"kommune": "Meløy",
+"lat": 66.8166,
+"lon": 13.944,
+"namn": "Glomfjord",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04005006|Fredrikstad: Pet Star": {
+"fylke": "Østfold",
+"kommune": "Fredrikstad",
+"lat": 59.2182,
+"lon": 10.9298,
+"namn": "Fredrikstad",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005006|Kabelvåg: Foto-Otto": {
+"fylke": "",
+"kommune": "",
+"lat": 68.2,
+"lon": 14.2,
+"namn": "Lofoten",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005006|Nordfjordeid: Sirkuslinja på Fjordane Folkehøgskule, velkommen": {
+"fylke": "Vestland",
+"kommune": "Stad",
+"lat": 61.9122,
+"lon": 5.9856,
+"namn": "Nordfjordeid",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04005006|Stavanger: Sjokoladepiken": {
+"fylke": "",
+"kommune": "",
+"lat": 58.97,
+"lon": 5.733,
+"namn": "Stavanger",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005006|Vardø: Hvor da? - Konkurranse": {
+"fylke": "Buskerud",
+"kommune": "Hol",
+"lat": 60.5337,
+"lon": 8.209,
+"namn": "Geilo",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04005104|Arendal: Modelldukker": {
+"fylke": "Agder",
+"kommune": "Arendal",
+"lat": 58.4612,
+"lon": 8.7669,
+"namn": "Arendal",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005104|Koppang: Hvor da? - Konkurranse": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.395,
+"namn": "Trondheim",
+"sikker": false,
+"type": "fast"
+},
+"PRHO04005104|Lyngdal: Julekrybbe": {
+"fylke": "Innlandet",
+"kommune": "Gran",
+"lat": 60.3592,
+"lon": 10.5728,
+"namn": "Gran",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04005105|Bergen: Korskirken (Mellomstikk)": {
+"fylke": "",
+"kommune": "",
+"lat": 60.392,
+"lon": 5.322,
+"namn": "Bergen",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005105|Danmark: Peers julesylte": {
+"fylke": "Innlandet",
+"kommune": "Lillehammer",
+"lat": 61.1151,
+"lon": 10.4663,
+"namn": "Lillehammer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005105|Folldal: Hvor da? - Konkurranse": {
+"fylke": "Innlandet",
+"kommune": "Dovre",
+"lat": 61.9875,
+"lon": 9.2556,
+"namn": "Dovre",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04005105|Romsa: Kristtornskog": {
+"fylke": "Troms",
+"kommune": "Tromsø",
+"lat": 69.6546,
+"lon": 18.9637,
+"namn": "Tromsø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005105|Skien: Ibsens sjokoladerier": {
+"fylke": "Telemark",
+"kommune": "Skien",
+"lat": 59.2096,
+"lon": 9.609,
+"namn": "Skien",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005105|Steinkjer: Ei ny tid": {
+"fylke": "Trøndelag",
+"kommune": "Steinkjer",
+"lat": 64.0148,
+"lon": 11.4954,
+"namn": "Steinkjer",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005106|Bergen: Arne Musikkforening": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.4587,
+"lon": 5.4391,
+"namn": "Ytre Arna",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04005106|Kristiansand: Hvor da? - konkurranse": {
+"fylke": "Finnmark",
+"kommune": "Vardø",
+"lat": 70.3705,
+"lon": 31.1095,
+"namn": "Vardø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005106|Levanger: Klesdesigner": {
+"fylke": "Trøndelag",
+"kommune": "Levanger",
+"lat": 63.7464,
+"lon": 11.2996,
+"namn": "Levanger",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005106|Osterøy: Besøk på Havråtunet, juletre i hus": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005106|Stor-Elvdal: Sirupstynnkake": {
+"fylke": "",
+"kommune": "",
+"lat": 61.6,
+"lon": 11.2,
+"namn": "Østerdalen",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005106|Tvedestrand: Tannlegekunst": {
+"fylke": "Agder",
+"kommune": "Kvinesdal",
+"lat": 58.2675,
+"lon": 6.806,
+"namn": "Lindland",
+"sikker": false,
+"type": "Grend"
+},
+"PRHO04005106|Ålesund: Urtesnaps": {
+"fylke": "Møre og Romsdal",
+"kommune": "Ålesund",
+"lat": 62.4723,
+"lon": 6.1549,
+"namn": "Ålesund",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005204|Baroniet Rosendal: Julaften": {
+"fylke": "Vestland",
+"kommune": "Kvinnherad",
+"lat": 59.9859,
+"lon": 6.0116,
+"namn": "Rosendal",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04005204|Steinkjer: Sirkusjente": {
+"fylke": "",
+"kommune": "",
+"lat": 59.913,
+"lon": 10.739,
+"namn": "Oslo",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005205|Hamar: Gamle leker": {
+"fylke": "Østfold",
+"kommune": "Fredrikstad",
+"lat": 59.2182,
+"lon": 10.9298,
+"namn": "Fredrikstad",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005205|Kjerringøy: Halvdan Sivertsen synger Jul i nord": {
+"fylke": "Nordland",
+"kommune": "Bodø",
+"lat": 67.5195,
+"lon": 14.7643,
+"namn": "Kjerringøy",
+"sikker": false,
+"type": "Grend"
+},
+"PRHO04005205|Masfjorden: Gubben og hesten": {
+"fylke": "Vestland",
+"kommune": "Masfjorden",
+"lat": 60.7995,
+"lon": 5.3004,
+"namn": "Masfjorden",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04005206|Meldal: Fjellfinn - fjellturer som medisin": {
+"fylke": "Trøndelag",
+"kommune": "Orkland",
+"lat": 63.0472,
+"lon": 9.7139,
+"namn": "Meldal",
+"sikker": false,
+"type": "Tettsted"
+},
+"PRHO04005206|Ringsaker: Grefsheim gård, avslutning": {
+"fylke": "Innlandet",
+"kommune": "Ringsaker",
+"lat": 60.7903,
+"lon": 10.9584,
+"namn": "Grefsheim",
+"sikker": true,
+"type": "Gard"
+},
+"PRHO04005206|Ringsaker: Grefsheim gård, juletradisjoner på kjøkkenet": {
+"fylke": "Innlandet",
+"kommune": "Ringsaker",
+"lat": 60.8822,
+"lon": 10.9503,
+"namn": "Ringsaker",
+"sikker": true,
+"type": "Kommune"
+},
+"PRHO04005206|Ringsaker: Grefsheim gård, velkommen og nissen kommer": {
+"fylke": "Innlandet",
+"kommune": "Ringsaker",
+"lat": 60.7903,
+"lon": 10.9584,
+"namn": "Grefsheim",
+"sikker": false,
+"type": "Gard"
+},
+"PRHO04005304|Bergen: Turistvertinna i Fana": {
+"fylke": "Vestland",
+"kommune": "Bergen",
+"lat": 60.2634,
+"lon": 5.3459,
+"namn": "Fana",
+"sikker": false,
+"type": "Bydel"
+},
+"PRHO04005304|Driva: CP-rafting": {
+"fylke": "",
+"kommune": "",
+"lat": 63.43,
+"lon": 10.4,
+"namn": "Trøndelag",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005304|Eikefjord: Tojulstraktorer": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.6034,
+"lon": 5.3842,
+"namn": "Eikefjorden",
+"sikker": true,
+"type": "Fjord"
+},
+"PRHO04005304|Finnmark: Kjærlighet på finsk": {
+"fylke": "",
+"kommune": "",
+"lat": 70.0,
+"lon": 25.0,
+"namn": "Finnmark",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005304|Skåbu: Hestekar": {
+"fylke": "Vestland",
+"kommune": "Kinn",
+"lat": 61.5996,
+"lon": 5.0328,
+"namn": "Florø",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005305|Drammen: Sweet Mahal": {
+"fylke": "Buskerud",
+"kommune": "Drammen",
+"lat": 59.7439,
+"lon": 10.2045,
+"namn": "Drammen",
+"sikker": true,
+"type": "By"
+},
+"PRHO04005305|Leksvik: Rolf og Elsa sitt bryllup": {
+"fylke": "Trøndelag",
+"kommune": "Indre Fosen",
+"lat": 63.6727,
+"lon": 10.6232,
+"namn": "Leksvik",
+"sikker": true,
+"type": "Tettsted"
+},
+"PRHO04005305|Vardø: Flysimulator": {
+"fylke": "Finnmark",
+"kommune": "Alta",
+"lat": 69.9689,
+"lon": 23.2716,
+"namn": "Alta",
+"sikker": false,
+"type": "By"
+},
+"PRHO04005306|Austbygde: Madrugada og sanghund (syngehund)": {
+"fylke": "",
+"kommune": "",
+"lat": 63.72,
+"lon": 8.75,
+"namn": "Frøya",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005306|Brandbu: Flysimulator": {
+"fylke": "Innlandet, Akershus",
+"kommune": "Gran, Lunner, Jevnaker",
+"lat": 60.3666,
+"lon": 10.5286,
+"namn": "Hadeland",
+"sikker": false,
+"type": "Landskapsområde"
+},
+"PRHO04005306|Finnøy: Bedehusturisme": {
+"fylke": "Rogaland",
+"kommune": "Stavanger",
+"lat": 59.1712,
+"lon": 5.8739,
+"namn": "Finnøy",
+"sikker": false,
+"type": "Annen administrativ inndeling"
+},
+"PRHO04005306|Programledere - i bevegelse": {
+"fylke": "",
+"kommune": "",
+"lat": 60.35,
+"lon": 6.55,
+"namn": "Hardanger",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005306|Randesund: Båtbygger": {
+"fylke": "",
+"kommune": "",
+"lat": 58.146,
+"lon": 7.995,
+"namn": "Kristiansand",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005306|Sandnes: Sommerfuglpark": {
+"fylke": "",
+"kommune": "",
+"lat": 58.2,
+"lon": 8.0,
+"namn": "Sørlandet",
+"sikker": false,
+"type": "region"
+},
+"PRHO04005306|Svaldbard: Surfing": {
+"fylke": "",
+"kommune": "",
+"lat": 78.22,
+"lon": 15.65,
+"namn": "Svalbard",
+"sikker": true,
+"type": "fast"
+},
+"PRHO04005306|Sylan: Revejeger": {
+"fylke": "Trøndelag",
+"kommune": "Tydal",
+"lat": 63.0073,
+"lon": 12.1844,
+"namn": "Sylan",
+"sikker": true,
+"type": "Fjellområde"
+}
+}
